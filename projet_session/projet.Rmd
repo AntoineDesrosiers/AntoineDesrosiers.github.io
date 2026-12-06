@@ -1,1 +1,98 @@
-Bonjour
+---
+title: "TITRE DE VOTRE PROJET"
+author: "Antoine Desrosiers"
+date: "`r format(Sys.Date(), '%11 %12 %2026')`"
+lang: fr
+output:
+  html_document:
+    toc: true
+    toc_float: true
+    number_sections: true
+    theme: flatly
+    self_contained: true
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, warning = FALSE, message = FALSE)
+library(tidyverse)
+```
+
+# Introduction
+
+Une ou deux phrases présentant le sujet et l'objectif du projet, ainsi que les
+outils numériques mobilisés à chaque étape du cycle de recherche.
+
+# Question de recherche et hypothèse
+
+## Question de recherche
+
+> Votre question de recherche ici.
+
+## Revue de la littérature
+
+Brève revue (3 à 5 sources) qui mène à l'hypothèse.
+
+## Hypothèse
+
+**H1 :** Votre hypothèse ici.
+
+## Outils utilisés
+
+- **Google Scholar / Elicit :** pourquoi et comment (recherche d'articles, mots-clés, etc.)
+- **Zotero :** organisation des sources, bibliographie
+
+# Collecte de données
+
+## Outil choisi
+
+Présentez l'outil (Factiva, Eureka, API, extraction Web en R, questionnaire, etc.)
+et justifiez ce choix.
+
+## Procédure de collecte
+
+Décrivez en détail les étapes : requêtes, filtres, période, taille de l'échantillon.
+
+```{r collecte, eval=FALSE}
+# Code de collecte (rangé dans projet_session/code/)
+# donnees <- read_csv("data/donnees.csv")
+```
+
+# Analyse et visualisation des données
+
+## Outil utilisé
+
+Présentez l'outil (R, Excel, Tableau, etc.) et comment vous vous en êtes servi.
+
+## Résultats
+
+```{r analyse, eval=FALSE}
+# donnees %>%
+#   count(variable) %>%
+#   ggplot(aes(x = variable, y = n)) +
+#   geom_col() +
+#   labs(title = "Titre du graphique", x = "", y = "")
+```
+
+Interprétation des résultats : ce que montre le graphique par rapport à l'hypothèse.
+
+# Discussion
+
+## Résultats et hypothèse
+
+L'hypothèse est-elle confirmée, infirmée ou nuancée ? Quelles sont les limites ?
+
+## Choix des outils
+
+Expliquez vos choix selon vos valeurs, votre philosophie ou vos besoins, en vous
+appuyant sur les critères vus en classe :
+
+- **Accessibilité :**
+- **Communauté d'utilisateurs :**
+- **Popularité dans mon domaine :**
+- **Compatibilité avec d'autres outils :**
+- **Transparence et réplicabilité :**
+- **Adaptabilité et flexibilité :**
+
+# Références
+
+Bibliographie (exportée depuis Zotero).
