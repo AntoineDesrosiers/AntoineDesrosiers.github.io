@@ -17,6 +17,62 @@ knitr::opts_chunk$set(echo = TRUE, warning = FALSE, message = FALSE)
 library(tidyverse)
 ```
 
+# Idées pour la conception de ce projet
+
+Question de recherche :
+
+- Comment un artiste peut gagner la chanson de l’année à l’ADISQ ?
+
+Variables :
+
+-	Stats popularité classement (streams, réseaux sociaux, radio)
+
+- Textes (mots simples, rimes en « é »)
+
+- Mélodie intéressante (pas accords de base)
+
+- Review (score de la presse)
+
+Théorie : 
+
+- Bien que la croyance partagée = chanson de l’année veut dire la meilleure chanson, c’est plutôt un concours de popularité.
+
+- C’est la popularité d’une chanson qui est associé au fait d’être gagnant à l’ADISQ dans la catégorie de la chanson de l’année plutôt que sa qualité (sonore, texte, arrangements).
+
+Hypothèses : 
+
+- H1 : plus une chanson nommée est populaire, plus elle a de chances de gagner.
+
+- H2 : plus une chanson nommée a des indicateurs de qualité élevés, plus elle a de chances de gagner.
+
+- Autre hypothèse : la qualité n’a aucune valeur (il y a des chansons vraiment laissées à désirer)
+
+Population :
+
+- Toutes les nominations et gagants de l’ADISQ, Genre 500 chansons sur 50 ans ?
+
+Échantillon : 
+
+- 2025 à l’ADISQ, 10 chansons
+
+Limites :
+
+- Prédiction : Angine = première fois que ça arrive pas de texte, donc populaire.
+
+- Inférence : juste une année (trop long dans le cadre de cette évaluation).
+
+- Pas accès aux débats du jury ou du moins, de comment les gens ont réellement pensé lors du vote.
+
+- Subjectivité dans les variables quant à la qualité
+
+-	Prédiction pour gagner « la chanson de l’année » à l’ADISQ ?
+
+Disscussion avec Claude concernant la Question de recherche
+
+-	Plus courte : « La popularité d'une chanson explique-t-elle sa victoire à la catégorie Chanson de l'année de l'ADISQ ? » C'est plus simple et plus sûr si les données de qualité sont difficiles à obtenir.
+
+-	Plus large : « Qu'est-ce qui distingue les gagnantes des autres nominées à l'ADISQ ? » C'est exploratoire, avec moins de lien direct avec une théorie, donc moins fort pour la partie hypothético-déductive.
+
 # Introduction
 
 Une ou deux phrases présentant le sujet et l'objectif du projet, ainsi que les
