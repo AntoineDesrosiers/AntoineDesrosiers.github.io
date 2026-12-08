@@ -17,51 +17,6 @@ knitr::opts_chunk$set(echo = TRUE, warning = FALSE, message = FALSE)
 library(tidyverse)
 ```
 
-# Idées pour la conception de ce projet
-
-Variables :
-
--	Stats popularité classement (streams, réseaux sociaux, radio)
-
-- Textes (mots simples, rimes en « é »)
-
-- Mélodie intéressante (pas accords de base)
-
-- Review (score de la presse)
-
-
-
-Hypothèses : 
-
-- H1 : plus une chanson nommée est populaire, plus elle a de chances de gagner.
-
-- H2 : plus une chanson nommée a des indicateurs de qualité élevés, plus elle a de chances de gagner.
-
-- Autre hypothèse : la qualité n’a aucune valeur (il y a des chansons vraiment laissées à désirer)
-
-Population :
-
-- Toutes les nominations et gagants de l’ADISQ, Genre 500 chansons sur 50 ans ?
-
-Échantillon : 
-
-- 2025 à l’ADISQ, 10 chansons en nomination
-
-- Top 10 des chansons les plus populaires (pour comparer si nominations s'y retrouvent)
-
-Limites :
-
-- Prédiction : Angine = première fois que ça arrive pas de texte, donc populaire.
-
-- Inférence : juste une année (trop long dans le cadre de cette évaluation).
-
-- Pas accès aux débats du jury ou du moins, de comment les gens ont réellement pensé lors du vote.
-
-- Subjectivité dans les variables quant à la qualité
-
--	Prédiction pour gagner « la chanson de l’année » à l’ADISQ ?
-
-
 # Introduction
 
 Une ou deux phrases présentant le sujet et l'objectif du projet, ainsi que les
@@ -111,14 +66,29 @@ https://consensus.app/search/popularite-et-victoire-chanson/eDdGEtqiQj2T8IHWD5oE
 
 # Collecte de données
 
+## Méthodologie
+
+La population de cette étude sont les chansons francophones québécoises nomminées dans la catégorie "Chanson de l'année" pour le gala de l'ADISQ depuis sa création en 1979, ainsi que toutes les chansons francophones québécoises issues du top 10 des chansons les plus populaires de l'année (publiée la même année) de la même période. Totalisant ainsi 417 nominations à l'ADISQ et 450 chansons pour corpus de chansons du classement d'écoute de l'année entre 1979 et 2024. Dans le cadre de cette évaluation, le corpus a été réduit à une seule année, soit 2024. Cela totalise un corpus de 10 nominations à l'ADISQ et 10 chansons issues du classement global. Évidemment, cet échantillon contient une limite majeure; elle n'est pas comparée entre plusieurs années pour faire un verdict (**VOIR SI JE FAIS DEUX ANNÉES, SI C'EST PAS TROP LONG**).
+
+Il y a trois variables explicatives possibles dans le schéma. X1 : Popularité de la chanson. X2 : Qualité de la chanson. X3 : Critique de la chanson par la presse. La variable dépendante (Y) est donc le résultat de la nomination (lauréat ou refus). Le but étant de vérifier si X2 et X3 ont un impact sur le résultat ou X1 a elle-seule pour mener à Y.
+
+Leurs indicateurs dans le tableau vont ainsi : statistiques d'écoutes par les streams sur la plateforme *Spotify* (X1), la complexité des paroles (échelle 1-10) (X2) et son score (*review*) émis par la presse (1-10) (X3). Le codage sera fait par moi. Le score de la deuxième variable basée sur la qualité de la chanson sera codée par moi pour 3 chansons et le reste du corpus sera ensuite codé par Claude. Bien que subjectif, je tâcherai à faire une lecture adéquate du texte de la chanson, d'analyser la complexité des rimes (si seulement en "er" ou une répition de deux même mots pour une rime), d'analyser les accords choisis (accords de base) et le type d'instrumentalisation (musique de chambre ou orschestre).
+
 ## Outil choisi
 
 Présentez l'outil (Factiva, Eureka, API, extraction Web en R, questionnaire, etc.)
 et justifiez ce choix.
 
+**Gemini 4 Neon** : Extraction des nominations de la chanson de l'année et la chanson populaire de l'année à partir de la base de données ADISQ trouvée sur le web.
+
 ## Procédure de collecte
 
 Décrivez en détail les étapes : requêtes, filtres, période, taille de l'échantillon.
+
+Streams en date du 3 novembre 2024 (date ADISQ 2024)
+**Malheureusement c'est impossible**
+
+
 
 ```{r collecte, eval=FALSE}
 # Code de collecte (rangé dans projet_session/code/)
@@ -149,6 +119,20 @@ Interprétation des résultats : ce que montre le graphique par rapport à l'hyp
 
 L'hypothèse est-elle confirmée, infirmée ou nuancée ? Quelles sont les limites ?
 
+
+Limites :
+
+- Prédiction : Angine = première fois que ça arrive pas de texte, donc populaire.
+
+- Inférence : juste une année (trop long dans le cadre de cette évaluation).
+
+- Pas accès aux débats du jury ou du moins, de comment les gens ont réellement pensé lors du vote.
+
+- Subjectivité dans les variables quant à la qualité
+
+-	Prédiction pour gagner « la chanson de l’année » à l’ADISQ ?
+
+
 ## Choix des outils
 
 Expliquez vos choix selon vos valeurs, votre philosophie ou vos besoins, en vous
@@ -162,6 +146,9 @@ appuyant sur les critères vus en classe :
 - **Adaptabilité et flexibilité :**
 
 # Outils utilisés (note active)
+
+Avec Gemini : j'ai fait le tableau de 417 si quelqu'un voulait continuer la démarche.
+
 
 
 # Références
