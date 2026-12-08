@@ -19,10 +19,6 @@ library(tidyverse)
 
 # Idées pour la conception de ce projet
 
-Question de recherche :
-
-- Comment un artiste peut gagner la chanson de l’année à l’ADISQ ?
-
 Variables :
 
 -	Stats popularité classement (streams, réseaux sociaux, radio)
@@ -33,11 +29,7 @@ Variables :
 
 - Review (score de la presse)
 
-Théorie : 
 
-- Bien que la croyance partagée = chanson de l’année veut dire la meilleure chanson, c’est plutôt un concours de popularité.
-
-- C’est la popularité d’une chanson qui est associé au fait d’être gagnant à l’ADISQ dans la catégorie de la chanson de l’année plutôt que sa qualité (sonore, texte, arrangements).
 
 Hypothèses : 
 
@@ -53,7 +45,9 @@ Population :
 
 Échantillon : 
 
-- 2025 à l’ADISQ, 10 chansons
+- 2025 à l’ADISQ, 10 chansons en nomination
+
+- Top 10 des chansons les plus populaires (pour comparer si nominations s'y retrouvent)
 
 Limites :
 
@@ -67,11 +61,6 @@ Limites :
 
 -	Prédiction pour gagner « la chanson de l’année » à l’ADISQ ?
 
-Disscussion avec Claude concernant la Question de recherche
-
--	Plus courte : « La popularité d'une chanson explique-t-elle sa victoire à la catégorie Chanson de l'année de l'ADISQ ? » C'est plus simple et plus sûr si les données de qualité sont difficiles à obtenir.
-
--	Plus large : « Qu'est-ce qui distingue les gagnantes des autres nominées à l'ADISQ ? » C'est exploratoire, avec moins de lien direct avec une théorie, donc moins fort pour la partie hypothético-déductive.
 
 # Introduction
 
@@ -82,19 +71,42 @@ outils numériques mobilisés à chaque étape du cycle de recherche.
 
 ## Question de recherche
 
-> Votre question de recherche ici.
+Le 8 novembre dernier, *Angine de Poitrine* a mis feu aux différents médias québécois lorsque le groupe a mis les mains sur le *Félix de la Chanson de l'Année* lors de la cérémonie de l'ADISQ 2026. En effet, malgré que leur chanson "Fabienk" n'a qu'un mot propre *SÉBASTIEN* dans leur chanson, leur nomination a tout de même été admise. De grands chanteur comme *Mario Pelchat* et de multiples commentateurs médiatiques ont lever le voile sur ce scandale ! (XXX) Selon eux, ce n'est pas une chanson réellement francophone de qualité. Bien que le groupe a ammassé des millions de streams et une popularité internationale, dont notamment une participation au *Talk Show* populaire de *Jimmy Fallon* le 14 septembre dernier (XXX), une bonne partie du public québécois ont tout de même trouvé le moyen de critiquer les deux saguenéens de provenance intergalactique, né il y a 333 années.
+
+En regardant les lauréats des années précédantes, on peut y voir les chansons : "La fin du show" des *Cowboys Fringuants*, mais aussi "À ma manière" de *Roxanne Bruneau*. La deuxième artiste n'est pas reconnue pour la qualité de ses textes, mais plutôt pour sa performance vocale et sa personnalité excentrique. Cela m'a mené à ma question : *La popularité d'une chanson explique-t-elle sa victoire à la catégorie Chanson de l'année de l'ADISQ ?* Cet micro projet de recherche est une tentative de requestionner cette croyance partagée que le *Félix de la Chanson de l'Année* à l'ADISQ au Québec récompense la meilleure chanson (qualité de son textes, sa mélodie et les scores des critiques). Si on élargit le cadre conceptuel, je discute des critères formels de récompenses dans un secteur artistique fondé par la subjectivité des acteurs sociaux et du jury.
 
 ## Revue de la littérature
 
-Brève revue (3 à 5 sources) qui mène à l'hypothèse.
+La littérature sur les prix musicaux suggère que la popularité aide à gagner, sans toutefois suffire. Aux *Grammy*, la soirée de prix et de récompenses la plus importante en Amérique du Nord, les albums restés plus longtemps aux palmarès ont davantage de chances de l'emporter, mais la critique et l'ancienneté dans le champ, soit le style musical de l'album, comptent pour le choix du jury (Schmutz et Van Venrooij, 2018). Au Québec, Ollivier (2006) montre que les honneurs symboliques avantagent certains artistes, notamment des auteurs-compositeurs-interprètes jugés plus légitimes. Ainsi, leur prestige préalable à la soirée de récompense influencerait leur chance de gagner un prix ou d'être nominé dans une catégorie. Dans une lignée similaire, Lussier (2014) décrit les galas comme des instances qui mettent en visibilité ce qui mérite d'être valorisé. Un écart entre popularité marchande et victoire symbolique est donc plausible.
+
+De l'autre côté, dans un concours muscial national télévisé en Allemagne, le succès au classement et la présence médiatique d'un artiste avant le vote influencent positivement son résultat de gagner un concours (Budzinski et Pannicke, 2022). Deux précautions s'imposent. D'abord, la popularité se mesure de plusieurs façons (ventes, palmarès, écoutes, exposition radio) et varie dans le temps (Lee et Lee, 2018; Aguiar et al., 2021). Ensuite, un prix peut lui-même accroître la demande, ce qui complique l'interprétation d'une corrélation (Watson et Anand, 2006; Negro et al., 2022).
+
+La littérature discute d'albums et de concours mettant en vedette un artiste précis comme l'Eurovision par exemple (Budzinski et Pannicke, 2022). Aucune étude consultée dans le cadre de ce projet ne compare les gagnants de l'ADISQ aux autres finalistes à l'aide d'une mesure de popularité antérieure au vote. Dans ce cadre, le projet discute d'un prix basé sur une chanson précise plutôt que sur un prix basé sur la carrière d'un artiste ou de sa direction artistique pour un projet englobant, comme un album ou une tournée.
 
 ## Hypothèse
 
-**H1 :** Votre hypothèse ici.
+Bien que la croyance partagée veut que le *Félix de la Chanson de l’Année* récompense la meilleure chanson en terme de qualité (arrangements, texte, mélodie), c’est plutôt un concours de popularité. La popularité ne refère pas ici à l'artiste, mais vise plutôt les résultats statistiques de la chanson (streams, spin radio, vues sur un vidéoclip).
+
+Puisque la popularité préalable favorise inéquivoquement les chances de victoire dans différent concours ou prix-récompenses, je formule une hypothèse dans le cadre d'un prix basé sur une unité d'analyse, soit une chanson. 
+
+- **H1** : la chanson gagnante est la plus populaire parmi les nominations d'une même année.
+- **H2** : les chansons nominées se classent dans le top 10 des chansons les plus populaires de l'année. *(La nomination ADISQ est composée de 10 chansons)*
+- **H0** : la chanson gagnante n'est pas la plus populaire parmi les nominations d'une même année.
 
 ## Outils utilisés
 
-- **Google Scholar / Elicit :** pourquoi et comment (recherche d'articles, mots-clés, etc.)
+Pourquoi et comment (recherche d'articles, mots-clés, etc.)
+
+- **Claude Sonnet 5.5 :** Question de recherche
+
+- **Consensus :** Courte revue de la littérature : 
+
+Le prompt : 
+La popularité d'une chanson explique-t-elle sa victoire à la catégorie Chanson de l'année de l'ADISQ ?;
+Les chansons gagnantes de l’ADISQ étaient-elles plus populaires que les autres finalistes avant le vote ?
+
+https://consensus.app/search/popularite-et-victoire-chanson/eDdGEtqiQj2T8IHWD5oEOg/?utm_source=share&utm_medium=clipboard
+
 - **Zotero :** organisation des sources, bibliographie
 
 # Collecte de données
@@ -148,6 +160,9 @@ appuyant sur les critères vus en classe :
 - **Compatibilité avec d'autres outils :**
 - **Transparence et réplicabilité :**
 - **Adaptabilité et flexibilité :**
+
+# Outils utilisés (note active)
+
 
 # Références
 
