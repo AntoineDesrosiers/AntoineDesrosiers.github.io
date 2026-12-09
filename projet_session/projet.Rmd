@@ -1,5 +1,5 @@
 ---
-title: "TITRE DE VOTRE PROJET"
+title: "Le Félix de la Chanson de l'année est remis à ... !"
 author: "Antoine Desrosiers"
 date: "`r format(Sys.Date(), '%11 %12 %2026')`"
 lang: fr
@@ -11,11 +11,6 @@ output:
     theme: flatly
     self_contained: true
 ---
-
-```{r setup, include=FALSE}
-knitr::opts_chunk$set(echo = TRUE, warning = FALSE, message = FALSE)
-library(tidyverse)
-```
 
 # Introduction
 
@@ -72,7 +67,7 @@ La population de cette étude sont les chansons francophones québécoises nommi
 
 Il y a deux variables explicatives dans le schéma conceptuel. X1 : Popularité de la chanson et X2 : Qualité de la chanson. La variable dépendante (Y) est le résultat de la nomination (lauréat ou refus). Le but étant de vérifier si X2 a un impact sur le résultat ou X1 a elle-seule pour mener à Y.
 
-Leurs indicateurs dans le tableau vont ainsi : statistiques d'écoutes par les streams sur la plateforme *Spotify* (X1) et la qualité des paroles de la chanson (échelle 1-10) (X2). Dans un idéal-type, le score de X2 basé sur la qualité des paroles de la chanson serait codé par moi pour 3 chansons et le reste du corpus serait ensuite codé par Claude, selon ma grille de codage. Cependant, en raison de manque de temps pour ce projet fictif, j'ai décidé de co-construire la grille de codage avec Gemini (mes indicateurs et ses calculs) et attribué l'entièreté des paroles à analyser à Gemini.
+Leurs indicateurs dans le tableau vont ainsi : statistiques d'écoutes par les streams sur la plateforme *Spotify* (X1) et la qualité des paroles de la chanson (échelle 1-10) (X2). Dans un idéal-type, le score de X2 basé sur la qualité des paroles de la chanson serait codé par moi pour 3 chansons et le reste du corpus serait ensuite codé par l'IA, selon ma grille de codage. Cependant, en raison de manque de temps pour ce projet fictif, j'ai décidé de co-construire la grille de codage avec Gemini (mes indicateurs et ses calculs) et attribué l'entièreté des paroles à analyser à Gemini.
 
 J'ai d'abord perdu le contrôle : Gemini a fait une grille trop complexe de calcul que je ne pouvais produire par moi-même. J'ai donc simplifié la grille à seulement deux dimensions : la qualité des rimes et la complexité des mots. Le calcul est démontré dans la prochaine section.
 
@@ -89,9 +84,7 @@ et justifiez ce choix.
 
 Pour mesurer la popularité d'une chanson dans le cadre de sa nomination à l'ADISQ 2024, j'ai besoin de son nombre de streams la journée du gala, soit le 3 novembre 2024. Cependant, Spotify ne rend pas disponible le nombre de streams à une période donnée. Des outils comme *Wayback Machine* ou *MyStreamCount* sont utiles, mais dans le contexte hermétique du Québec, les chansons ne sont pas assez populaires et donc, ne sont pas mesurées par ces plateformes. En effet, il n'y a pas l'historique complet des chansons, mais seulement quelques points dans le temps, voir aucun. *Chartmetrics* est une bonne option. Les développeurs offrent la possibilité de louer l'API pendant une période donnée. Cependant, le prix à l'utilisation est déraisonnable dans le cadre de cette évaluation. Dû à la barrière de coût, je ne peux vérifier si les chansons nominées à l'ADISQ ou celles issues du top 10 des chansons les plus populaires au Québec sont bel et bien comptabilisées. C'est pourquoi, après discussion avec le professeur, il a été établi que les données pour la variable X1 seraient randomisés avec l'IA. Ce projet de session ne repose donc pas sur des faits observables.
 
-La première étape de la collecte de données fut de créer un classeur Excel à partir des 10 nominations dans la catégorie "Chanson de l'année" à l'ADISQ 2024 (n = 10). Après une recherche très rapide sur Google, on y trouve un tableau qui comptabilise l'entièreté des nominations à l'ADISQ entre 1979 et 2024 **(LIEN)**. J'ai donc extrait mes 10 chansons.
-
-La deuxième étape de la collecte de donnée fut de randomiser les streams des chansons issues de mon corpus de 10 chansons nominées à l'ADISQ en 2024. Gemini 4 Neon a généré les streams "de façon reproductible (distribution log-normale réaliste pour le marché québécois, graine aléatoire seed = 2024)". **(Figure 1)**
+La première étape de la collecte de données fut de créer un classeur Excel à partir des 10 nominations dans la catégorie "Chanson de l'année" à l'ADISQ 2024 (n = 10). Après une recherche très rapide sur Google, on y trouve un tableau qui comptabilise l'entièreté des nominations à l'ADISQ entre 1979 et 2024 **(LIEN)**. J'ai extrait mes 10 chansons avec *command-F* et fait le tri à la main dans Excel. La deuxième étape de la collecte de donnée fut de randomiser les streams des chansons issues de mon corpus de 10 chansons nominées à l'ADISQ en 2024. Gemini 4 Neon a généré les streams "de façon reproductible (distribution log-normale réaliste pour le marché québécois, graine aléatoire seed = 2024)". **(Figure 1)**
 
 Ensuite, j'ai répertorié les 10 chansons les plus populaires sur la liste de lecture Spotify mise de l'avant par l'ADISQ en novembre 2024. Cette-dernière répertorie les chansons les plus écoutées selon leurs données. Encore une fois, ces données comportent des limites. Il peut y avoir des choix éditoriaux, mais dans le cadre de cette étude fictive et pour les mêmes raisons émises plus haut, ces données sont collectées. Il vont permettre de tester H2; comparer la popularité des chansons nominées et non-nominées. **(Figure 2)**
 
@@ -101,11 +94,6 @@ La phase plus complexe en terme d'utilisation d'outils et de collecte de donnée
 Afin d'évaluer la qualité textuelle des chansons (X2), j'ai conçu une grille de codage sur 10 points avec l'assistance de l'intelligence artificielle, à partir de deux critères que j'ai définis : la qualité des rimes (en accordant une cote plus faible aux rimes faciles, notamment en -er) et la complexité des mots (en attribuant une meilleure note à un vocabulaire recherché plutôt qu'à des mots très communs du quotidien (comme maison ou papa)). Pour assurer une comparaison équitable entre les chansons, le protocole prévoit de ne comptabiliser le refrain qu'une seule fois et d'exclure les mots grammaticaux vides (le, la, de, je, tu...) afin de n'analyser que les noms, verbes, adjectifs et adverbes. La grille finale retenue repose sur deux dimensions égales.
 
 La qualité des rimes (5 points) évalue chaque fin de vers selon une échelle simple à trois niveaux : 0 point pour une rime facile en -er/-é, une répétition ou une absence de rime ; 1 point pour une rime standard ; et 2 points pour une rime riche ou originale, le total étant ramené sur 5. La complexité des mots (5 points) attribue une note de 1 à 5 selon la proportion de mots pleins qui sortent du vocabulaire courant de base (de moins de 10 % pour 1 point jusqu'à 40 % et plus pour 5 points). Cette grille sera appliquée de manière uniforme par l'IA afin de calculer le score final sur 10 de chacune des chansons à l'étude.
-
-```{r collecte, eval=FALSE}
-# Code de collecte (rangé dans projet_session/code/)
-# donnees <- read_csv("data/donnees.csv")
-```
 
 # Analyse et visualisation des données
 
@@ -117,18 +105,10 @@ Présentez l'outil (R, Excel, Tableau, etc.) et comment vous vous en êtes servi
 **Numbers** : 
 **Gemini** :
 **Word** : corpus des textes des 10 chansons dans un seul fichier.
-**Whisper** : mais ça ne fontionnait pas bien ! Je peux montrer le code, mais ça n'écrit pas en vers. J'ai dû copier-coller les textes des chansons à partir des pages *Bandcamp* de chacun des artistes. J'aurais d'ailleurs voulu utiliser *rvest* pour effectuer du webscraping, mais le processus (copier-coller) est beaucoup plus simple et efficace dans ce contexte.
-**rvest** : j'ai hésité à faire une tentative pour passer le paywall the Chartmetrics, mais j'ai dérivé de cette solution pour deux raisons: (a) je ne détiens pas les compétences; (b) il y a un problème éthique quant au vol de données privées.
+**Whisper** : je voulais l'utiliser à tout prix, mais ça ne fonctionnait pas avec des paroles de chansons ! Le code figure dans GitHub : on voit que ça n'écrit pas en vers, mais uniquement en texte continu. J'ai dû copier-coller les textes des chansons à partir des pages *Bandcamp*, *Musixmatch*, *Lyrics On Demand* et *CajunLyrics* de chacune des chanson. J'aurais d'ailleurs voulu utiliser *rvest* pour effectuer du webscraping, mais le processus (copier-coller textuel) est beaucoup plus simple et efficace dans ce contexte.
+**rvest** : j'ai hésité à faire une tentative pour passer le paywall de Chartmetrics, mais j'ai dérivé de cette solution pour deux raisons : (a) je ne détiens pas les compétences; (b) il y a un problème éthique quant au vol de données privées.
 
 ## Résultats
-
-```{r analyse, eval=FALSE}
-# donnees %>%
-#   count(variable) %>%
-#   ggplot(aes(x = variable, y = n)) +
-#   geom_col() +
-#   labs(title = "Titre du graphique", x = "", y = "")
-```
 
 Interprétation des résultats : ce que montre le graphique par rapport à l'hypothèse.
 
@@ -138,8 +118,19 @@ Interprétation des résultats : ce que montre le graphique par rapport à l'hyp
 
 L'hypothèse est-elle confirmée, infirmée ou nuancée ? Quelles sont les limites ?
 
+**(Figure 1)** :
+![Classement des streams Spotify simulés des chansons en nomination à l'ADISQ 2024](images/graphique_streams_adisq2024.png)
 
-Limites :
+**(Figure 2)** :
+![Top 10 Spotify Québec (2024) et présence aux nominations de l'ADISQ](images/graphique_top10_spotify_adisq2024.png)
+
+**(Figure 3)** :
+![Score de qualité textuelle des chansons nommées à l'ADISQ 2024](images/graphique_paroles_adisq2024.png)
+
+
+Conclusion : comparaison du classement **(Figure 1)** et **(Figure 3)** et qui aurait dû gagner. La **(Figure 2)** démontre vrai stats, donc peut-être que ça été respecté, mais il y avait X chansons qui n'étaient pas présente à l'ADISQ en nomination.
+
+**Limites :**
 
 - Prédiction : Angine = première fois que ça arrive pas de texte, donc populaire.
 
@@ -173,6 +164,10 @@ appuyant sur les critères vus en classe :
 Avec Gemini : j'ai fait le tableau de 417 si quelqu'un voulait continuer la démarche.
 
 X1 et X2 c'est de voir lequel a le plus d'impact finalement (la popularité ou le texte ?)
+
+GitHub : itératif et incrémental, transparence des données et des versions.
+
+Positron : pour utilisation language R et Markdown.
 
 
 # Références
