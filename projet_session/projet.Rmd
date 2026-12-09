@@ -21,9 +21,9 @@ outils numériques mobilisés à chaque étape du cycle de recherche.
 
 ## Question de recherche
 
-Le 8 novembre dernier, *Angine de Poitrine* a mis feu aux différents médias québécois lorsque le groupe a mis les mains sur le *Félix de la Chanson de l'Année* lors de la cérémonie de l'ADISQ 2026. En effet, malgré que leur chanson "Fabienk" n'a qu'un mot propre "*Sébastien*" dans leur chanson, leur nomination a tout de même été admise. De grands chanteur comme *Mario Pelchat* et de multiples commentateurs médiatiques ont lever le voile sur ce scandale ! (XXX) Selon eux, ce n'est pas une chanson réellement francophone de qualité. Bien que le groupe a ammassé des millions de streams et une popularité internationale, dont notamment une participation au *Talk Show* populaire de *Jimmy Fallon* le 14 septembre dernier (XXX), une bonne partie du public québécois ont tout de même trouvé le moyen de critiquer les deux saguenéens de provenance intergalactique, né il y a 333 années.
+Le 8 novembre dernier, *Angine de Poitrine* a mis feu aux différents médias québécois lorsque le groupe a mis les mains sur le *Félix de la Chanson de l'Année* lors de la cérémonie de l'ADISQ 2026. En effet, malgré que leur chanson "Fabienk" n'a qu'un mot propre "*Sébastien*" dans leur chanson, leur nomination a tout de même été admise. De grands chanteur comme *Mario Pelchat* et de multiples commentateurs médiatiques ont levé le voile sur ce scandale ! (XXX) Selon eux, ce n'est pas une chanson réellement francophone de qualité. Bien que le groupe a ammassé des millions de streams et une popularité internationale, dont notamment une participation au *Talk Show* populaire de *Jimmy Fallon* le 14 septembre dernier (XXX), une bonne partie du public québécois ont tout de même trouvé le moyen de critiquer les deux saguenéens de provenance intergalactique, né il y a 333 an.
 
-En regardant les lauréats des années précédantes, on peut y voir les chansons : "La fin du show" des *Cowboys Fringuants*, mais aussi "À ma manière" de *Roxanne Bruneau*. La deuxième artiste n'est pas reconnue pour la qualité de ses textes, mais plutôt pour sa performance vocale et sa personnalité excentrique. Cela m'a mené à ma question : *La popularité d'une chanson explique-t-elle sa victoire à la catégorie Chanson de l'année de l'ADISQ ?* Cet micro projet de recherche est une tentative de requestionner cette croyance partagée que le *Félix de la Chanson de l'Année* à l'ADISQ au Québec récompense la meilleure chanson (qualité de son textes, sa mélodie et les scores des critiques). Si on élargit le cadre conceptuel, je discute des critères formels de récompenses dans un secteur artistique fondé par la subjectivité des acteurs sociaux et du jury.
+En regardant les lauréats des années précédentes, on peut y voir les chansons : "La fin du show" des *Cowboys Fringants*, mais aussi "À ma manière" de *Roxane Bruneau*. La deuxième artiste n'est pas reconnue pour la qualité de ses textes, mais plutôt pour sa performance vocale et sa personnalité excentrique. Cela m'a mené à ma question : *La popularité d'une chanson explique-t-elle sa victoire à la catégorie Chanson de l'année de l'ADISQ ?* Ce micro projet de recherche est une tentative de requestionner cette croyance partagée que le *Félix de la Chanson de l'Année* à l'ADISQ au Québec récompense la meilleure chanson (qualité de son textes, sa mélodie et les scores des critiques). Si on élargit le cadre conceptuel, je discute des critères formels de récompenses dans un secteur artistique fondé par la subjectivité des acteurs sociaux et du jury.
 
 ## Revue de la littérature
 
@@ -31,7 +31,7 @@ La littérature sur les prix musicaux suggère que la popularité aide à gagner
 
 De l'autre côté, dans un concours muscial national télévisé en Allemagne, le succès au classement et la présence médiatique d'un artiste avant le vote influencent positivement son résultat de gagner un concours (Budzinski et Pannicke, 2022). Deux précautions s'imposent. D'abord, la popularité se mesure de plusieurs façons (ventes, palmarès, écoutes, exposition radio) et varie dans le temps (Lee et Lee, 2018; Aguiar et al., 2021). Ensuite, un prix peut lui-même accroître la demande, ce qui complique l'interprétation d'une corrélation (Watson et Anand, 2006; Negro et al., 2022).
 
-La littérature discute d'albums et de concours mettant en vedette un artiste précis comme l'Eurovision par exemple (Budzinski et Pannicke, 2022). Aucune étude consultée dans le cadre de ce projet ne compare les gagnants de l'ADISQ aux autres finalistes à l'aide d'une mesure de popularité antérieure au vote. Dans ce cadre, le projet discute d'un prix basé sur une chanson précise plutôt que sur un prix basé sur la carrière d'un artiste ou de sa direction artistique pour un projet englobant, comme un album ou une tournée.
+La littérature discute d'albums et de concours mettant en vedette un artiste comme à l'Eurovision par exemple (Budzinski et Pannicke, 2022). Aucune étude consultée dans le cadre de ce projet ne compare les gagnants de l'ADISQ aux autres finalistes à l'aide d'une mesure de popularité antérieure au vote. Dans ce cadre, le projet discute d'un prix basé sur une chanson précise plutôt que sur un prix basé sur la carrière d'un artiste ou de sa direction artistique pour un projet englobant, comme un album ou une tournée.
 
 ## Hypothèse
 
@@ -63,7 +63,7 @@ https://consensus.app/search/popularite-et-victoire-chanson/eDdGEtqiQj2T8IHWD5oE
 
 ## Méthodologie
 
-La population de cette étude sont les chansons francophones québécoises nomminées dans la catégorie "Chanson de l'année" pour le gala de l'ADISQ depuis sa création en 1979, ainsi que toutes les chansons francophones québécoises issues du top 10 des chansons les plus populaires de l'année (publiée la même année) depuis 1979. Totalisant ainsi 417 nominations à l'ADISQ et 450 chansons pour corpus de chansons du classement d'écoute de l'année entre 1979 et 2024. Dans le cadre de cette évaluation, le corpus a été réduit à une seule année, soit 2024. Cela totalise un corpus de 10 nominations à l'ADISQ et 10 chansons issues du classement global. Évidemment, cet échantillon contient une limite majeure : elle n'est pas longétudinale, donc elle ne compare pas plusieurs années. Dans le cadre de cet évaluation, seulement les données de l'année 2024 seront récoltées.
+La population de cette étude sont les chansons francophones québécoises nomminées dans la catégorie "Chanson de l'année" pour le gala de l'ADISQ depuis sa création en 1979, ainsi que toutes les chansons francophones québécoises issues du top 10 des chansons les plus populaires de l'année (publiée la même année) depuis 1979. Totalisant ainsi 417 nominations à l'ADISQ et 450 chansons pour corpus de chansons du classement d'écoute de l'année entre 1979 et 2024. Dans le cadre de cette évaluation, le corpus a été réduit à une seule année, soit 2024. Cela totalise un corpus de 10 nominations à l'ADISQ et 10 chansons issues du classement global. Évidemment, cet échantillon contient une limite majeure : elle n'est pas longitudinale, donc elle ne compare pas plusieurs années. Dans le cadre de cette évaluation, seulement les données de l'année 2024 seront récoltées.
 
 Il y a deux variables explicatives dans le schéma conceptuel. X1 : Popularité de la chanson et X2 : Qualité de la chanson. La variable dépendante (Y) est le résultat de la nomination (lauréat ou refus). Le but étant de vérifier si X2 a un impact sur le résultat ou X1 a elle-seule pour mener à Y.
 
@@ -82,13 +82,13 @@ et justifiez ce choix.
 
 ## Procédure de collecte
 
-Pour mesurer la popularité d'une chanson dans le cadre de sa nomination à l'ADISQ 2024, j'ai besoin de son nombre de streams la journée du gala, soit le 3 novembre 2024. Cependant, Spotify ne rend pas disponible le nombre de streams à une période donnée. Des outils comme *Wayback Machine* ou *MyStreamCount* sont utiles, mais dans le contexte hermétique du Québec, les chansons ne sont pas assez populaires et donc, ne sont pas mesurées par ces plateformes. En effet, il n'y a pas l'historique complet des chansons, mais seulement quelques points dans le temps, voir aucun. *Chartmetrics* est une bonne option. Les développeurs offrent la possibilité de louer l'API pendant une période donnée. Cependant, le prix à l'utilisation est déraisonnable dans le cadre de cette évaluation. Dû à la barrière de coût, je ne peux vérifier si les chansons nominées à l'ADISQ ou celles issues du top 10 des chansons les plus populaires au Québec sont bel et bien comptabilisées. C'est pourquoi, après discussion avec le professeur, il a été établi que les données pour la variable X1 seraient randomisés avec l'IA. Ce projet de session ne repose donc pas sur des faits observables.
+Pour mesurer la popularité d'une chanson dans le cadre de sa nomination à l'ADISQ 2024, j'ai besoin de son nombre de streams la journée du gala, soit le 3 novembre 2024. Cependant, Spotify ne rend pas disponible le nombre de streams à une période donnée. Des outils comme *Wayback Machine* ou *MyStreamCount* sont utiles, mais dans le contexte hermétique du Québec, les chansons ne sont pas assez populaires et donc, ne sont pas mesurées par ces plateformes. En effet, il n'y a pas l'historique complet des chansons, mais seulement quelques points dans le temps, voir aucun. *Chartmetrics* est une bonne option. Les développeurs offrent la possibilité de louer l'API pendant une période donnée. Cependant, le prix à l'utilisation est déraisonnable dans le cadre de cette évaluation. Dû à la barrière de coût, je ne peux vérifier si les chansons nominées à l'ADISQ ou celles issues du top 10 des chansons les plus populaires au Québec sont comptabilisées à l'aide d'une méthodologie transparente. C'est pourquoi, après discussion avec le professeur, il a été établi que les données pour la variable X1 seraient randomisés avec l'IA. Ce projet de session ne repose donc pas sur des faits observables. J'ai hésité de faire une tentative avec *rvest* pour passer le paywall de Chartmetrics, mais j'ai dérivé de cette solution pour deux raisons : (a) je ne détiens pas les compétences; (b) il y a un problème éthique quant au vol de données privées.
 
 La première étape de la collecte de données fut de créer un classeur Excel à partir des 10 nominations dans la catégorie "Chanson de l'année" à l'ADISQ 2024 (n = 10). Après une recherche très rapide sur Google, on y trouve un tableau qui comptabilise l'entièreté des nominations à l'ADISQ entre 1979 et 2024 **(LIEN)**. J'ai extrait mes 10 chansons avec *command-F* et fait le tri à la main dans Excel. La deuxième étape de la collecte de donnée fut de randomiser les streams des chansons issues de mon corpus de 10 chansons nominées à l'ADISQ en 2024. Gemini 4 Neon a généré les streams "de façon reproductible (distribution log-normale réaliste pour le marché québécois, graine aléatoire seed = 2024)". **(Figure 1)**
 
 Ensuite, j'ai répertorié les 10 chansons les plus populaires sur la liste de lecture Spotify mise de l'avant par l'ADISQ en novembre 2024. Cette-dernière répertorie les chansons les plus écoutées selon leurs données. Encore une fois, ces données comportent des limites. Il peut y avoir des choix éditoriaux, mais dans le cadre de cette étude fictive et pour les mêmes raisons émises plus haut, ces données sont collectées. Il vont permettre de tester H2; comparer la popularité des chansons nominées et non-nominées. **(Figure 2)**
 
-La phase plus complexe en terme d'utilisation d'outils et de collecte de données vise X2. Je consolide une grille de codage avec Gemini et lui attribuer par la suite mon corpus de 10 chansons. À l'aide de l'outil *Whisper*, je vais d'abord transformer l'audio d'une chanson nomminée en texte.
+La phase plus complexe en terme d'utilisation d'outils et de collecte de données vise X2. Je consolide une grille de codage avec Gemini et lui attribuer par la suite mon corpus de 10 chansons. À l'aide de l'outil *Whisper*, je voulais d'abord transformer l'audio d'une chanson nomminée en texte. Cependant, j'ai vite réalisé que ce n'était pas un outil efficace pour cette étude, étant donné que l'outil n'est pas configuré pour transcrire les vers des chansons, donc ses rimes. Le code figure dans GitHub. Alors, j'ai dû copier-coller les textes des chansons à partir des pages *Bandcamp*, *Musixmatch*, *Lyrics On Demand* et *CajunLyrics* pour chacune des chanson. J'aurais d'ailleurs voulu utiliser *rvest* pour effectuer du webscraping, mais le processus (copier-coller textuel) est beaucoup plus simple et plus efficace dans ce contexte. Cependant, il serait utile pour un plus grand corpus de chanson.
 
 ## Grille de codage
 Afin d'évaluer la qualité textuelle des chansons (X2), j'ai conçu une grille de codage sur 10 points avec l'assistance de l'intelligence artificielle, à partir de deux critères que j'ai définis : la qualité des rimes (en accordant une cote plus faible aux rimes faciles, notamment en -er) et la complexité des mots (en attribuant une meilleure note à un vocabulaire recherché plutôt qu'à des mots très communs du quotidien (comme maison ou papa)). Pour assurer une comparaison équitable entre les chansons, le protocole prévoit de ne comptabiliser le refrain qu'une seule fois et d'exclure les mots grammaticaux vides (le, la, de, je, tu...) afin de n'analyser que les noms, verbes, adjectifs et adverbes. La grille finale retenue repose sur deux dimensions égales.
@@ -105,27 +105,36 @@ Présentez l'outil (R, Excel, Tableau, etc.) et comment vous vous en êtes servi
 **Numbers** : 
 **Gemini** :
 **Word** : corpus des textes des 10 chansons dans un seul fichier.
-**Whisper** : je voulais l'utiliser à tout prix, mais ça ne fonctionnait pas avec des paroles de chansons ! Le code figure dans GitHub : on voit que ça n'écrit pas en vers, mais uniquement en texte continu. J'ai dû copier-coller les textes des chansons à partir des pages *Bandcamp*, *Musixmatch*, *Lyrics On Demand* et *CajunLyrics* de chacune des chanson. J'aurais d'ailleurs voulu utiliser *rvest* pour effectuer du webscraping, mais le processus (copier-coller textuel) est beaucoup plus simple et efficace dans ce contexte.
-**rvest** : j'ai hésité à faire une tentative pour passer le paywall de Chartmetrics, mais j'ai dérivé de cette solution pour deux raisons : (a) je ne détiens pas les compétences; (b) il y a un problème éthique quant au vol de données privées.
+**Whisper** : Inefficace dans ce contexte
+**rvest** : Inefficace dans le contexte de retranscription de paroles. Problème éthique et technique dans le cadre de ce projet pour dépasser le paywall.
 
 ## Résultats
 
-Interprétation des résultats : ce que montre le graphique par rapport à l'hypothèse.
+Interprétation des résultats : ce que montre les graphiques par rapport à l'hypothèse.
+
+**(Figure 1)** :
+
+![Classement des streams Spotify simulés des chansons en nomination à l'ADISQ 2024](images/graphique_streams_adisq2024.png)
+
+**(Figure 2)** : 
+les résultats ne sont pas simulés, mais je ne peux pas vérifier la méthodologie derrière ces résultats en ce qui trait le classement des chansons et leur différence de streams à une date précise.
+
+![Top 10 Spotify Québec (2024) et présence aux nominations de l'ADISQ](images/graphique_top10_spotify_adisq2024.png)
+
+**(Figure 3)** :
+
+![Score de qualité textuelle des chansons en nomination à l'ADISQ 2024](images/graphique_paroles_adisq2024.png)
+
+**(Figure 4)** : 
+Graphique de régression complètement effectué par Gemini. Il a été créé pour le plaisir (fun dans le cadre du projet) plutôt que pour la qualité de mon travail. Je n'ai pas les compétences réelles pour faire ce graphique; c'est dans l'optique de me faire ouvrir les yeux quant aux possibilités de R !
+
+![Probabilité prédite de victoire selon la popularité (X1) et les paroles (X2)](images/graphique_regression_logistique_adisq2024.png)
 
 # Discussion
 
 ## Résultats et hypothèse
 
 L'hypothèse est-elle confirmée, infirmée ou nuancée ? Quelles sont les limites ?
-
-**(Figure 1)** :
-![Classement des streams Spotify simulés des chansons en nomination à l'ADISQ 2024](images/graphique_streams_adisq2024.png)
-
-**(Figure 2)** :
-![Top 10 Spotify Québec (2024) et présence aux nominations de l'ADISQ](images/graphique_top10_spotify_adisq2024.png)
-
-**(Figure 3)** :
-![Score de qualité textuelle des chansons nommées à l'ADISQ 2024](images/graphique_paroles_adisq2024.png)
 
 
 Conclusion : comparaison du classement **(Figure 1)** et **(Figure 3)** et qui aurait dû gagner. La **(Figure 2)** démontre vrai stats, donc peut-être que ça été respecté, mais il y avait X chansons qui n'étaient pas présente à l'ADISQ en nomination.
@@ -160,8 +169,6 @@ appuyant sur les critères vus en classe :
 - **Adaptabilité et flexibilité :**
 
 # Outils utilisés (note active)
-
-Avec Gemini : j'ai fait le tableau de 417 si quelqu'un voulait continuer la démarche.
 
 X1 et X2 c'est de voir lequel a le plus d'impact finalement (la popularité ou le texte ?)
 

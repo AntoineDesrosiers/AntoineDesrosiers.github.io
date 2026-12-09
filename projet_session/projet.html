@@ -27,41 +27,6 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-/* CSS for syntax highlighting */
-html { -webkit-text-size-adjust: 100%; }
-pre > code.sourceCode { white-space: pre; position: relative; }
-pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
-pre > code.sourceCode > span:empty { height: 1.2em; }
-.sourceCode { overflow: visible; }
-code.sourceCode > span { color: inherit; text-decoration: inherit; }
-div.sourceCode { margin: 1em 0; }
-pre.sourceCode { margin: 0; }
-@media screen {
-div.sourceCode { overflow: auto; }
-}
-@media print {
-pre > code.sourceCode { white-space: pre-wrap; }
-pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
-}
-pre.numberSource code
-  { counter-reset: source-line 0; }
-pre.numberSource code > span
-  { position: relative; left: -4em; counter-increment: source-line; }
-pre.numberSource code > span > a:first-child::before
-  { content: counter(source-line);
-    position: relative; left: -1em; text-align: right; vertical-align: baseline;
-    border: none; display: inline-block;
-    -webkit-touch-callout: none; -webkit-user-select: none;
-    -khtml-user-select: none; -moz-user-select: none;
-    -ms-user-select: none; user-select: none;
-    padding: 0 4px; width: 4em;
-  }
-pre.numberSource { margin-left: 3em;  padding-left: 4px; }
-div.sourceCode
-  {   }
-@media screen {
-pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
-}
 </style>
 
 
@@ -175,19 +140,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </section>
 <section id="procédure-de-collecte" class="level2">
 <h2 class="anchored" data-anchor-id="procédure-de-collecte">Procédure de collecte</h2>
-<p>Pour mesurer la popularité d’une chanson dans le cadre de sa nomination à l’ADISQ 2024, j’ai besoin de son nombre de streams la journée du gala, soit le 3 novembre 2024. Cependant, Spotify ne rend pas disponible le nombre de streams à une période donnée. Des outils comme <em>Wayback Machine</em> ou <em>MyStreamCount</em> sont utiles, mais dans le contexte hermétique du Québec, les chansons ne sont pas assez populaires et donc, ne sont pas mesurées par ces plateformes. En effet, il n’y a pas l’historique complet des chansons, mais seulement quelques points dans le temps, voir aucun. <em>Chartmetrics</em> est une bonne option. Les développeurs offrent la possibilité de louer l’API pendant une période donnée. Cependant, le prix à l’utilisation est déraisonnable dans le cadre de cette évaluation. Dû à la barrière de coût, je ne peux vérifier si les chansons nominées à l’ADISQ ou celles issues du top 10 des chansons les plus populaires au Québec sont bel et bien comptabilisées. C’est pourquoi, après discussion avec le professeur, il a été établi que les données pour la variable X1 seraient randomisés avec l’IA. Ce projet de session ne repose donc pas sur des faits observables.</p>
+<p>Pour mesurer la popularité d’une chanson dans le cadre de sa nomination à l’ADISQ 2024, j’ai besoin de son nombre de streams la journée du gala, soit le 3 novembre 2024. Cependant, Spotify ne rend pas disponible le nombre de streams à une période donnée. Des outils comme <em>Wayback Machine</em> ou <em>MyStreamCount</em> sont utiles, mais dans le contexte hermétique du Québec, les chansons ne sont pas assez populaires et donc, ne sont pas mesurées par ces plateformes. En effet, il n’y a pas l’historique complet des chansons, mais seulement quelques points dans le temps, voir aucun. <em>Chartmetrics</em> est une bonne option. Les développeurs offrent la possibilité de louer l’API pendant une période donnée. Cependant, le prix à l’utilisation est déraisonnable dans le cadre de cette évaluation. Dû à la barrière de coût, je ne peux vérifier si les chansons nominées à l’ADISQ ou celles issues du top 10 des chansons les plus populaires au Québec sont comptabilisées à l’aide d’une méthodologie transparente. C’est pourquoi, après discussion avec le professeur, il a été établi que les données pour la variable X1 seraient randomisés avec l’IA. Ce projet de session ne repose donc pas sur des faits observables. J’ai hésité de faire une tentative avec <em>rvest</em> pour passer le paywall de Chartmetrics, mais j’ai dérivé de cette solution pour deux raisons : (a) je ne détiens pas les compétences; (b) il y a un problème éthique quant au vol de données privées.</p>
 <p>La première étape de la collecte de données fut de créer un classeur Excel à partir des 10 nominations dans la catégorie “Chanson de l’année” à l’ADISQ 2024 (n = 10). Après une recherche très rapide sur Google, on y trouve un tableau qui comptabilise l’entièreté des nominations à l’ADISQ entre 1979 et 2024 <strong>(LIEN)</strong>. J’ai extrait mes 10 chansons avec <em>command-F</em> et fait le tri à la main dans Excel. La deuxième étape de la collecte de donnée fut de randomiser les streams des chansons issues de mon corpus de 10 chansons nominées à l’ADISQ en 2024. Gemini 4 Neon a généré les streams “de façon reproductible (distribution log-normale réaliste pour le marché québécois, graine aléatoire seed = 2024)”. <strong>(Figure 1)</strong></p>
 <p>Ensuite, j’ai répertorié les 10 chansons les plus populaires sur la liste de lecture Spotify mise de l’avant par l’ADISQ en novembre 2024. Cette-dernière répertorie les chansons les plus écoutées selon leurs données. Encore une fois, ces données comportent des limites. Il peut y avoir des choix éditoriaux, mais dans le cadre de cette étude fictive et pour les mêmes raisons émises plus haut, ces données sont collectées. Il vont permettre de tester H2; comparer la popularité des chansons nominées et non-nominées. <strong>(Figure 2)</strong></p>
-<p>La phase plus complexe en terme d’utilisation d’outils et de collecte de données vise X2. Je consolide une grille de codage avec Gemini et lui attribuer par la suite mon corpus de 10 chansons. À l’aide de l’outil <em>Whisper</em>, je vais d’abord transformer l’audio d’une chanson nomminée en texte.</p>
+<p>La phase plus complexe en terme d’utilisation d’outils et de collecte de données vise X2. Je consolide une grille de codage avec Gemini et lui attribuer par la suite mon corpus de 10 chansons. À l’aide de l’outil <em>Whisper</em>, je voulais d’abord transformer l’audio d’une chanson nomminée en texte. Cependant, j’ai vite réalisé que ce n’était pas un outil efficace pour cette étude, étant donné que l’outil n’est pas configuré pour transcrire les vers des chansons, donc ses rimes. Le code figure dans GitHub. Alors, j’ai dû copier-coller les textes des chansons à partir des pages <em>Bandcamp</em>, <em>Musixmatch</em>, <em>Lyrics On Demand</em> et <em>CajunLyrics</em> pour chacune des chanson. J’aurais d’ailleurs voulu utiliser <em>rvest</em> pour effectuer du webscraping, mais le processus (copier-coller textuel) est beaucoup plus simple et plus efficace dans ce contexte. Cependant, il serait utile pour un plus grand corpus de chanson.</p>
 </section>
 <section id="grille-de-codage" class="level2">
 <h2 class="anchored" data-anchor-id="grille-de-codage">Grille de codage</h2>
 <p>Afin d’évaluer la qualité textuelle des chansons (X2), j’ai conçu une grille de codage sur 10 points avec l’assistance de l’intelligence artificielle, à partir de deux critères que j’ai définis : la qualité des rimes (en accordant une cote plus faible aux rimes faciles, notamment en -er) et la complexité des mots (en attribuant une meilleure note à un vocabulaire recherché plutôt qu’à des mots très communs du quotidien (comme maison ou papa)). Pour assurer une comparaison équitable entre les chansons, le protocole prévoit de ne comptabiliser le refrain qu’une seule fois et d’exclure les mots grammaticaux vides (le, la, de, je, tu…) afin de n’analyser que les noms, verbes, adjectifs et adverbes. La grille finale retenue repose sur deux dimensions égales.</p>
 <p>La qualité des rimes (5 points) évalue chaque fin de vers selon une échelle simple à trois niveaux : 0 point pour une rime facile en -er/-é, une répétition ou une absence de rime ; 1 point pour une rime standard ; et 2 points pour une rime riche ou originale, le total étant ramené sur 5. La complexité des mots (5 points) attribue une note de 1 à 5 selon la proportion de mots pleins qui sortent du vocabulaire courant de base (de moins de 10 % pour 1 point jusqu’à 40 % et plus pour 5 points). Cette grille sera appliquée de manière uniforme par l’IA afin de calculer le score final sur 10 de chacune des chansons à l’étude.</p>
-<div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Code de collecte (rangé dans projet_session/code/)</span></span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="co"># donnees &lt;- read_csv("data/donnees.csv")</span></span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
-</div>
 </section>
 </section>
 <section id="analyse-et-visualisation-des-données" class="level1">
@@ -195,18 +156,21 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="outil-utilisé" class="level2">
 <h2 class="anchored" data-anchor-id="outil-utilisé">Outil utilisé</h2>
 <p>Présentez l’outil (R, Excel, Tableau, etc.) et comment vous vous en êtes servi.</p>
-<p><strong>R</strong> : <strong>Numbers</strong> : <strong>Gemini</strong> : <strong>Word</strong> : corpus des textes des 10 chansons dans un seul fichier. <strong>Whisper</strong> : je voulais l’utiliser à tout prix, mais ça ne fonctionnait pas avec des paroles de chansons ! Le code figure dans GitHub : on voit que ça n’écrit pas en vers, mais uniquement en texte continu. J’ai dû copier-coller les textes des chansons à partir des pages <em>Bandcamp</em>, <em>Musixmatch</em>, <em>Lyrics On Demand</em> et <em>CajunLyrics</em> de chacune des chanson. J’aurais d’ailleurs voulu utiliser <em>rvest</em> pour effectuer du webscraping, mais le processus (copier-coller textuel) est beaucoup plus simple et efficace dans ce contexte. <strong>rvest</strong> : j’ai hésité à faire une tentative pour passer le paywall de Chartmetrics, mais j’ai dérivé de cette solution pour deux raisons : (a) je ne détiens pas les compétences; (b) il y a un problème éthique quant au vol de données privées.</p>
+<p><strong>R</strong> : <strong>Numbers</strong> : <strong>Gemini</strong> : <strong>Word</strong> : corpus des textes des 10 chansons dans un seul fichier. <strong>Whisper</strong> : Inefficace dans ce contexte <strong>rvest</strong> : Inefficace dans le contexte de retranscription de paroles. Problème éthique et technique dans le cadre de ce projet pour dépasser le paywall.</p>
 </section>
 <section id="résultats" class="level2">
 <h2 class="anchored" data-anchor-id="résultats">Résultats</h2>
-<div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="co"># donnees %&gt;%</span></span>
-<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="co">#   count(variable) %&gt;%</span></span>
-<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="co">#   ggplot(aes(x = variable, y = n)) +</span></span>
-<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="co">#   geom_col() +</span></span>
-<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a><span class="co">#   labs(title = "Titre du graphique", x = "", y = "")</span></span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Interprétation des résultats : ce que montre les graphiques par rapport à l’hypothèse.</p>
+<p><strong>(Figure 1)</strong> : <img src="images/graphique_streams_adisq2024.png" class="img-fluid" alt="Classement des streams Spotify simulés des chansons en nomination à l’ADISQ 2024"></p>
+<p><strong>(Figure 2)</strong> : les résultats ne sont pas simulés, mais je ne peux pas vérifier la méthodologie derrière ces résultats en ce qui trait le classement des chansons et leur différence de streams à une date précise. <img src="images/graphique_top10_spotify_adisq2024.png" class="img-fluid" alt="Top 10 Spotify Québec (2024) et présence aux nominations de l’ADISQ"></p>
+<p><strong>(Figure 3)</strong> : <img src="images/graphique_paroles_adisq2024.png" class="img-fluid" alt="Score de qualité textuelle des chansons nommées à l’ADISQ 2024"></p>
+<p><strong>(Figure 4)</strong> : Graphique de régression complètement effectué par Gemini. Il a été créé pour le plaisir (fun dans le cadre du projet) plutôt que pour la qualité de mon travail. Je n’ai pas les compétences réelles pour faire ce graphique; c’est dans l’optique de me faire ouvrir les yeux quant aux possibilités de R !</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/graphique_regression_logistique_adisq2024.png" class="img-fluid figure-img"></p>
+<figcaption>Probabilité prédite de victoire selon la popularité (X1) et les paroles (X2)</figcaption>
+</figure>
 </div>
-<p>Interprétation des résultats : ce que montre le graphique par rapport à l’hypothèse.</p>
 </section>
 </section>
 <section id="discussion" class="level1">
@@ -214,11 +178,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="résultats-et-hypothèse" class="level2">
 <h2 class="anchored" data-anchor-id="résultats-et-hypothèse">Résultats et hypothèse</h2>
 <p>L’hypothèse est-elle confirmée, infirmée ou nuancée ? Quelles sont les limites ?</p>
-<p><strong>(Figure 1)</strong> : <img src="images/graphique_streams_adisq2024.png" class="img-fluid" alt="Classement des streams Spotify simulés des chansons en nomination à l’ADISQ 2024"></p>
-<p><strong>(Figure 2)</strong> : <img src="images/graphique_top10_spotify_adisq2024.png" class="img-fluid" alt="Top 10 Spotify Québec (2024) et présence aux nominations de l’ADISQ"></p>
-<p><strong>(Figure 3)</strong> : <img src="images/graphique_paroles_adisq2024.png" class="img-fluid" alt="Score de qualité textuelle des chansons nommées à l’ADISQ 2024"></p>
 <p>Conclusion : comparaison du classement <strong>(Figure 1)</strong> et <strong>(Figure 3)</strong> et qui aurait dû gagner. La <strong>(Figure 2)</strong> démontre vrai stats, donc peut-être que ça été respecté, mais il y avait X chansons qui n’étaient pas présente à l’ADISQ en nomination.</p>
-<p>Limites :</p>
+<p><strong>Limites :</strong></p>
 <ul>
 <li><p>Prédiction : Angine = première fois que ça arrive pas de texte, donc populaire.</p></li>
 <li><p>Inférence : juste une année (trop long dans le cadre de cette évaluation).</p></li>
@@ -244,7 +205,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </section>
 <section id="outils-utilisés-note-active" class="level1">
 <h1>Outils utilisés (note active)</h1>
-<p>Avec Gemini : j’ai fait le tableau de 417 si quelqu’un voulait continuer la démarche.</p>
 <p>X1 et X2 c’est de voir lequel a le plus d’impact finalement (la popularité ou le texte ?)</p>
 <p>GitHub : itératif et incrémental, transparence des données et des versions.</p>
 <p>Positron : pour utilisation language R et Markdown.</p>
