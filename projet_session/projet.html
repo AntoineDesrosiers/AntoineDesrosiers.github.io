@@ -27,7 +27,26 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="projet_files/libs/clipboard/clipboard.min.js"></script>
@@ -113,20 +132,20 @@ window.Quarto = {
 
 <section id="introduction" class="level1">
 <h1>Introduction</h1>
-<p>Une ou deux phrases présentant le sujet et l’objectif du projet, ainsi que les outils numériques mobilisés à chaque étape du cycle de recherche.</p>
+<p>À partir de la controverse entourant la victoire d’<em>Angine de Poitrine</em> à l’ADISQ 2026, ce micro-projet de recherche vise à vérifier si l’attribution du <em>Félix de la Chanson de l’année</em> s’explique davantage par la popularité commerciale d’une oeuvre ou par la qualité de ses paroles, en s’appuyant sur un échantillon exploratoire de l’édition 2024 (<span class="math inline">\(n = 10\)</span>). Pour mener à bien cette démarche à travers chaque étape du cycle de recherche, plusieurs outils numériques ont été mobilisés : <em>Claude Sonnet 5.5</em>, <em>Consensus</em> et <em>Zotero</em> pour la problématisation et la revue de la littérature ; <em>Excel</em>, <em>Word</em> et <em>Gemini Neon 4</em> pour la constitution du corpus, la simulation des écoutes et le codage textuel (après avoir écarté <em>Whisper</em> et <em>rvest</em>) ; ainsi que <em>R</em> dans l’environnement <em>Positron</em> et <em>GitHub</em> pour l’analyse statistique, la visualisation et la diffusion reproductible du rapport. <em>Gemini Neon 4</em> a aussi été utilisé pour la correction du texte.</p>
 </section>
 <section id="question-de-recherche-et-hypothèse" class="level1">
 <h1>Question de recherche et hypothèse</h1>
 <section id="question-de-recherche" class="level2">
 <h2 class="anchored" data-anchor-id="question-de-recherche">Question de recherche</h2>
-<p>Le 8 novembre dernier, <em>Angine de Poitrine</em> a mis feu aux différents médias québécois lorsque le groupe a mis les mains sur le <em>Félix de la Chanson de l’année</em> lors de la cérémonie de l’ADISQ 2026. En effet, malgré que leur chanson “Fabienk” ne contient qu’un mot propre (“<em>Sébastien</em>”) dans leur chanson, leur nomination a tout de même été admise. De grands chanteurs québécois comme <em>Mario Pelchat</em> et de multiples commentateurs médiatiques ont levé le voile sur ce scandale (XXX)! Selon eux, ce n’est pas une chanson francophone de qualité et ne mériterait pas d’être en nomination. Bien que le groupe ait ammassé des millions de streams et une popularité internationale, dont notamment une participation au <em>Talk Show</em> populaire de <em>Jimmy Fallon</em> le 14 septembre dernier (XXX), une grand nombre de québécois ont tout de même critiqué les deux saguenéens de provenance intergalactique, né il y a 333 an.</p>
+<p>Le 8 novembre dernier, <em>Angine de Poitrine</em> a mis feu aux différents médias québécois lorsque le groupe a mis les mains sur le <em>Félix de la Chanson de l’année</em> lors de la cérémonie de l’ADISQ 2026. En effet, malgré que leur chanson “Fabienk” ne contient qu’un mot propre (“<em>Sébastien</em>”) dans leur chanson, leur nomination a tout de même été admise. De grands chanteurs québécois comme <em>Mario Pelchat</em> et de multiples commentateurs médiatiques ont levé le voile sur ce scandale <span class="citation" data-cites="siag_chanson_2026">(<a href="#ref-siag_chanson_2026" role="doc-biblioref">Siag 2026</a>)</span>! Selon eux, ce n’est pas une chanson francophone de qualité et ne mériterait pas d’être en nomination. Bien que le groupe ait ammassé des millions de streams et une popularité internationale, dont notamment une participation au <em>Talk Show</em> populaire de <em>Jimmy Fallon</em> le 14 septembre dernier <span class="citation" data-cites="radio-canada_angine_2026">(<a href="#ref-radio-canada_angine_2026" role="doc-biblioref">Radio-Canada 2026</a>)</span>, une grand nombre de québécois ont tout de même critiqué les deux saguenéens de provenance intergalactique, né il y a 333 ans.</p>
 <p>Parmi les lauréats des éditions précédentes, on peut y voir les chansons : “La fin du show” des <em>Cowboys Fringants</em>, mais aussi “À ma manière” de <em>Roxane Bruneau</em>. La deuxième artiste n’est pas reconnue pour la qualité de ses textes, mais plutôt pour sa performance vocale et sa personnalité excentrique. Cela m’a mené à ma question : <em>La popularité d’une chanson explique-t-elle sa victoire à la catégorie “Chanson de l’année” de l’ADISQ ?</em> Ce micro projet de recherche fictif est une tentative de requestionner cette croyance partagée que le <em>Félix de la Chanson de l’année</em> à l’ADISQ au Québec récompense la meilleure chanson (qualité de son textes, sa mélodie et les scores des critiques). Si on élargit le cadre conceptuel, je discute des critères formels de récompenses dans un secteur artistique fondé par la subjectivité des acteurs sociaux et du jury.</p>
 </section>
 <section id="revue-de-la-littérature" class="level2">
 <h2 class="anchored" data-anchor-id="revue-de-la-littérature">Revue de la littérature</h2>
-<p>La littérature sur les prix musicaux suggère que la popularité aide à gagner, sans toutefois suffire. Aux <em>Grammys</em>, la soirée de prix et de récompenses la plus importante en Amérique du Nord, les albums restés plus longtemps aux palmarès ont davantage de chances de l’emporter, mais la critique et l’ancienneté dans le champ, soit le style musical de l’album, comptent pour le choix du jury (Schmutz et Van Venrooij, 2018). Au Québec, Ollivier (2006) souligne que les honneurs symboliques avantagent certains artistes, notamment des auteurs-compositeurs-interprètes (ACI) jugés plus légitimes. Ainsi, leur prestige préalable à la soirée de récompense influencerait leur chance de gagner un prix ou d’être en nomination dans une catégorie. Dans une lignée similaire, Lussier (2014) décrit les galas comme des instances qui mettent en visibilité ce qui mérite d’être valorisé. Un écart entre popularité marchande et victoire symbolique est donc plausible.</p>
-<p>De l’autre côté, dans un concours muscial national télévisé en Allemagne, le succès au classement et la présence médiatique d’un artiste avant le vote influencent positivement son résultat de gagner (Budzinski et Pannicke, 2022). Deux précautions s’imposent. D’abord, la popularité se mesure de plusieurs façons (ventes, palmarès, écoutes, exposition radio) et varie dans le temps (Lee et Lee, 2018; Aguiar et al., 2021). Ensuite, un prix peut lui-même accroître la demande, ce qui complique l’interprétation d’une corrélation (Watson et Anand, 2006; Negro et al., 2022).</p>
-<p>La littérature discute d’albums et de concours mettant en vedette un artiste comme à l’Eurovision (Budzinski et Pannicke, 2022). Aucune étude consultée dans le cadre de ce projet ne compare les gagnants de l’ADISQ aux autres finalistes à l’aide d’une mesure de popularité antérieure au vote. Ce projet discute d’un prix basé sur une chanson précise plutôt que sur un prix basé sur la carrière d’un artiste ou de sa direction artistique pour un projet englobant, comme un album ou une tournée.</p>
+<p>La littérature sur les prix musicaux suggère que la popularité aide à gagner, sans toutefois suffire. Aux <em>Grammys</em>, la soirée de prix et de récompenses la plus importante en Amérique du Nord, les albums restés plus longtemps aux palmarès ont davantage de chances de l’emporter, mais la critique et l’ancienneté dans le champ, soit le style musical de l’album, comptent pour le choix du jury <span class="citation" data-cites="schmutz_harmonizing_2018">(<a href="#ref-schmutz_harmonizing_2018" role="doc-biblioref">Schmutz et Van Venrooij 2018</a>)</span>. Au Québec, <span class="citation" data-cites="ollivier_snobs_2006">Ollivier (<a href="#ref-ollivier_snobs_2006" role="doc-biblioref">2006</a>)</span> souligne que les honneurs symboliques avantagent certains artistes, notamment des auteurs-compositeurs-interprètes (ACI) jugés plus légitimes. Ainsi, leur prestige préalable à la soirée de récompense influencerait leur chance de gagner un prix ou d’être en nomination dans une catégorie. Dans une lignée similaire, <span class="citation" data-cites="lussier_one_2014">Lussier (<a href="#ref-lussier_one_2014" role="doc-biblioref">2014</a>)</span> décrit les galas comme des instances qui mettent en visibilité ce qui mérite d’être valorisé. Un écart entre popularité marchande et victoire symbolique est donc plausible.</p>
+<p>De l’autre côté, dans un concours muscial national télévisé en Allemagne, le succès au classement et la présence médiatique d’un artiste avant le vote influencent positivement son résultat de gagner <span class="citation" data-cites="budzinski_does_2022">(<a href="#ref-budzinski_does_2022" role="doc-biblioref">Budzinski et Pannicke 2022</a>)</span>. Deux précautions s’imposent. D’abord, la popularité se mesure de plusieurs façons (ventes, palmarès, écoutes, exposition radio) et varie dans le temps <span class="citation" data-cites="lee_music_2018 aguiar_playlisting_2021">(<a href="#ref-lee_music_2018" role="doc-biblioref">Lee et Lee 2018</a>; <a href="#ref-aguiar_playlisting_2021" role="doc-biblioref">Aguiar et al. 2021</a>)</span>. Ensuite, un prix peut lui-même accroître la demande, ce qui complique l’interprétation d’une corrélation <span class="citation" data-cites="watson_award_2006 negro_whats_2022">(<a href="#ref-watson_award_2006" role="doc-biblioref">Watson et Anand 2006</a>; <a href="#ref-negro_whats_2022" role="doc-biblioref">Negro et al. 2022</a>)</span>.</p>
+<p>La littérature discute d’albums et de concours mettant en vedette un artiste comme à l’Eurovision <span class="citation" data-cites="budzinski_culturally_2016">(<a href="#ref-budzinski_culturally_2016" role="doc-biblioref">Budzinski et Pannicke 2016</a>)</span>. Aucune étude consultée dans le cadre de ce projet ne compare les gagnants de l’ADISQ aux autres finalistes à l’aide d’une mesure de popularité antérieure au vote. Ce projet discute d’un prix basé sur une chanson précise plutôt que sur un prix basé sur la carrière d’un artiste ou de sa direction artistique pour un projet englobant, comme un album ou une tournée.</p>
 </section>
 <section id="théorie-et-hypothèse" class="level2">
 <h2 class="anchored" data-anchor-id="théorie-et-hypothèse">Théorie et Hypothèse</h2>
@@ -148,7 +167,8 @@ window.Quarto = {
 <p>Le prompt : La popularité d’une chanson explique-t-elle sa victoire à la catégorie Chanson de l’année de l’ADISQ ?; Les chansons gagnantes de l’ADISQ étaient-elles plus populaires que les autres finalistes avant le vote ?</p>
 <p>https://consensus.app/search/popularite-et-victoire-chanson/eDdGEtqiQj2T8IHWD5oEOg/?utm_source=share&amp;utm_medium=clipboard</p>
 <ul>
-<li><strong>Zotero :</strong> organisation des sources, bibliographie</li>
+<li><p><strong>Zotero :</strong> L’outil est très populaire dans le domaine des sciences sociales pour organiser des sources et consolier une bibliographie. C’est un des outils les plus fiables pour classer ses fichiers et articles scientifiques, étant un logiciel complètement libre avec un code source ouvert. Une très grande communauté continue d’améliorer cet outil. Il est utilisé dans cette recherche pour le format de la bibliographie et la lecture des articles trouvés par <em>Consensus</em>.</p></li>
+<li><p><strong>GitHub</strong> : Tout au long de ce projet, <em>GitHub</em> a été utilisé dans le but de rendre la démarche itérative, incrémentale et transparente. Les données et les différentes itérations de ce projet sont publiées par des commits. <em>GitHub</em> permet aussi une publication rapide du projet sur mon site web. Cet outil est accessible gratuitement, populaire en sciences sociales, contient une très grande communauté et facilite la transprence et la réplicabilité d’une recherche scientifique. Il est aussi très flexible et adapaté aux différents outils.</p></li>
 </ul>
 </section>
 </section>
@@ -165,7 +185,7 @@ window.Quarto = {
 <h2 class="anchored" data-anchor-id="outils-utilisés-1">Outils utilisés</h2>
 <p>Présentez l’outil (Factiva, Eureka, API, extraction Web en R, questionnaire, etc.) et justifiez ce choix.</p>
 <p><strong>Gemini 4 Neon</strong> : Extraction du corpus global des nominations de “la chanson de l’année” et de “la chanson populaire de l’année” entre 1979 et 2024 à partir de la base de données ADISQ trouvée sur le web.</p>
-<p><strong>Excel</strong> :</p>
+<p><strong>Excel</strong> : XXX</p>
 </section>
 </section>
 <section id="données" class="level1">
@@ -173,7 +193,7 @@ window.Quarto = {
 <section id="procédure-de-collecte" class="level2">
 <h2 class="anchored" data-anchor-id="procédure-de-collecte">Procédure de collecte</h2>
 <p>Pour mesurer la popularité d’une chanson dans le cadre de sa nomination à l’ADISQ 2024, j’ai besoin de son nombre de streams la journée du gala, soit le 3 novembre 2024. Toutefois, <em>Spotify</em> ne rend pas disponible le nombre de streams à une période donnée. Des outils comme <em>Wayback Machine</em> ou <em>MyStreamCount</em> sont utiles, mais dans le contexte hermétique du Québec, les chansons ne sont pas assez populaires et donc, ne sont pas mesurées par ces plateformes. En effet, il n’y a pas l’historique complet des chansons, mais seulement quelques points dans le temps, voir aucun. <em>Chartmetrics</em> est un meilleur outil dans cette optique, car il surveille les données en profondeur, même pour les artistes issues de scènes alternatives ou à l’exterieur des États-Unis. Les développeurs offrent même la possibilité de louer l’API pendant une période donnée. Cependant, le prix à l’utilisation est déraisonnable dans le cadre de cette évaluation. Dû à la barrière de coût, je ne peux pas vérifier si les streams des chansons en nomination à l’ADISQ ou celles issues du top 10 des chansons les plus populaires au Québec sont comptabilisés de manière rigoureuse. Il y a donc ici un problème d’accès aux données, de transparence et de réplicabilité. C’est pourquoi, après discussion avec le professeur, il a été établi que les données pour la variable <span class="math inline">\(X_1\)</span> seraient randomisés avec l’IA. Ce projet de session ne repose donc pas sur des faits observables; il est purement fictif. J’ai hésité de faire une tentative avec l’outil <em>rvest</em> pour passer le paywall de <em>Chartmetrics</em>, mais j’ai dérivé de cette solution pour deux raisons : (a) je ne détiens pas les compétences en extraction de données web - je devrais trop m’appuyer sur l’IA; (b) il y a un problème éthique quant au vol de données privées.</p>
-<p>La première étape de la collecte de données fut de créer un classeur Excel à partir des 10 nominations dans la catégorie “Chanson de l’année” à l’ADISQ 2024 (<span class="math inline">\(n = 10\)</span>). Après une recherche très rapide sur Google, on y trouve un tableau qui comptabilise l’entièreté des nominations à l’ADISQ entre 1979 et 2024 <strong>(LIEN)</strong> (aussi disponible sur <em>GitHub</em> dans <code>data</code>). J’ai extrait mes 10 chansons avec <em>command-F</em> et effectué le tri à la main dans Excel. La deuxième étape de la collecte de donnée fut de randomiser les streams des chansons issues de mon corpus de 10 chansons en nomination à l’ADISQ en 2024. <em>Gemini 4 Neon</em> a généré les streams “de façon reproductible (distribution log-normale réaliste pour le marché québécois, graine aléatoire seed = 2024)”. <strong><em>(voir Figure 1)</em></strong></p>
+<p>La première étape de la collecte de données fut de créer un classeur Excel à partir des 10 nominations dans la catégorie “Chanson de l’année” à l’ADISQ 2024 (<span class="math inline">\(n = 10\)</span>). Après une recherche très rapide sur Google, on y trouve un tableau qui comptabilise l’entièreté des nominations à l’ADISQ entre 1979 et 2024 (disponible sur <em>GitHub</em> dans <code>data</code>). J’ai extrait mes 10 chansons avec <em>command-F</em> et effectué le tri à la main dans Excel. La deuxième étape de la collecte de donnée fut de randomiser les streams des chansons issues de mon corpus de 10 chansons en nomination à l’ADISQ en 2024. <em>Gemini 4 Neon</em> a généré les streams “de façon reproductible (distribution log-normale réaliste pour le marché québécois, graine aléatoire seed = 2024)”. <strong><em>(voir Figure 1)</em></strong></p>
 <p>Ensuite, j’ai répertorié les 10 chansons les plus populaires sur la liste de lecture <em>Spotify</em> mise de l’avant par l’ADISQ en novembre 2024. Cette-dernière répertorie les chansons les plus écoutées selon leurs données à l’interne. Encore une fois, ces données comportent des limites : il peut y avoir des choix éditoriaux. Pour cette étude fictive et pour les mêmes raisons émises plus haut, ces données ont été collectées. Il vont permettre de tester <span class="math inline">\(H_2\)</span>; comparer la popularité des chansons en nomination et celles qui figurent parmi les chansons les plus populaires sur <em>Spotify</em> mais qui ne figurent pas dans la catégorie à l’ADISQ. <strong>Il est à important de noter que ces données ne sont pas les mêmes que pour la</strong> <strong><em>Figure 1</em></strong>. En effet, le graphique compare les nominations ainsi que le classement réel des 10 chansons les plus populaires de 2024 selon l’ADISQ. Cela sous-entend que les données des streams pour la comparaison n’ont pas été randomnisés. <strong><em>(voir Figure 2)</em></strong></p>
 <p>La phase plus complexe en terme d’utilisation d’outils et de collecte de données vise <span class="math inline">\(X_2\)</span>. J’ai consolidé une grille de codage avec <em>Gemini</em> et lui a attribué par la suite mon corpus de 10 chansons. À l’aide de l’outil <em>Whisper</em>, je voulais d’abord transformer l’audio d’une chanson nomination en texte écrit. Cependant, j’ai vite réalisé que ce n’était pas un outil efficace pour cette utilisation, étant donné qu’il n’est pas configuré pour transcrire les vers de chansons, donc transcrire des rimes et différencier les couplets des refrains (le <code>code</code> figure dans <em>GitHub</em>). Alors, j’ai dû copier-coller dans un fichier <em>Word</em> les paroles des chansons à partir des pages <em>Bandcamp</em>, <em>Musixmatch</em>, <em>Lyrics On Demand</em> et <em>CajunLyrics</em>. J’aurais voulu utiliser <em>rvest</em> pour effectuer du webscraping et extraire automatiquement les paroles des différentes chansons à partir du site web <em>Musixmatch</em> ou <em>Genius</em>, mais le processus de copier-coller les paroles est beaucoup plus simple et plus efficace dans le contexte d’un petit échantillon. Cependant, il aurait été très utile pour un plus grand corpus de chansons.</p>
 </section>
@@ -245,7 +265,7 @@ window.Quarto = {
 <h2 class="anchored" data-anchor-id="résultats-et-hypothèses">Résultats et hypothèses</h2>
 <p>Dans le cadre de cette étude, les résultats permettent de nuancer les hypothèses de départ. En ce qui concerne <span class="math inline">\(H_1\)</span> (<em>la chanson gagnante est la plus populaire parmi les nominations d’une même année</em>), les données simulées de la <em>Figure 1</em> mènent au rejet de l’hypothèse : la lauréate réelle, “La fin du show” (Les Cowboys Fringants), n’occupe que le 4e rang (2,88 M de streams), loin derrière “Tite gomme” (5,59 M) et “Ensemble” (4,85 M). Toutefois, les données réelles non-simulées de la <em>Figure 2</em> viennent nuancer ce constat, puisque “La fin du show” y occupe bel et bien la première place du palmarès <em>Spotify</em>, ce qui tendrait au contraire à appuyer <span class="math inline">\(H_1\)</span> dans la réalité.</p>
 <p>Pour <span class="math inline">\(H_2\)</span> (<em>les chansons en nomination à l’ADISQ se classent dans les 10 chansons les plus écoutées de l’année</em>), l’hypothèse est également nuancée. Bien que la <em>Figure 2</em> révèle une convergence parfaite au sommet (les trois premières chansons classées sont aussi en nomination à l’ADISQ), seulement 4 chansons sur 10 du palmarès figurent parmi les finalistes. L’absence de titres très populaires, notamment anglophones ou instrumentaux démontre que la popularité favorise l’accès aux nominations, mais demeure filtrée par les critères linguistiques et institutionnels propres à l’ADISQ.</p>
-<p>Enfin, le croisement de la popularité simulée et de la qualité textuelle (<em>Figure 3</em>) ainsi que la modélisation exploratoire (<em>Figure 4</em>) montrent que la victoire ne revient ni au titre le plus écouté, ni à la meilleure plume. “La fin du show” se maintient plutôt juste au-dessus de la moyenne sur les deux axes à la fois. Ce constat rejoint la littérature sur les prix musicaux : comme le soulignent Schmutz et Van Venrooij (2018), la popularité marchande aide à accéder à la reconnaissance sans suffire à elle seule. Le gala de l’ADISQ agit ainsi à la fois comme un miroir du succès populaire et comme une instance de légitimation symbolique (Ollivier, 2006 ; Lussier, 2014), où le prestige préalable d’un groupe établi et la charge symbolique entourant “La fin du show” ont vraisemblablement pesé au-delà des seuls indicateurs quantitatifs mesurés ici.</p>
+<p>Enfin, le croisement de la popularité simulée et de la qualité textuelle (<em>Figure 3</em>) ainsi que la modélisation exploratoire (<em>Figure 4</em>) montrent que la victoire ne revient ni au titre le plus écouté, ni à la meilleure plume. “La fin du show” se maintient plutôt juste au-dessus de la moyenne sur les deux axes à la fois. Ce constat rejoint la littérature sur les prix musicaux : comme le soulignent <span class="citation" data-cites="schmutz_harmonizing_2018">Schmutz et Van Venrooij (<a href="#ref-schmutz_harmonizing_2018" role="doc-biblioref">2018</a>)</span>, la popularité marchande aide à accéder à la reconnaissance sans suffire à elle seule. Le gala de l’ADISQ agit ainsi à la fois comme un miroir du succès populaire et comme une instance de légitimation symbolique <span class="citation" data-cites="ollivier_snobs_2006 lussier_one_2014">(<a href="#ref-ollivier_snobs_2006" role="doc-biblioref">Ollivier 2006</a>; <a href="#ref-lussier_one_2014" role="doc-biblioref">Lussier 2014</a>)</span>, où le prestige préalable d’un groupe établi et la charge symbolique entourant “La fin du show” ont vraisemblablement pesé au-delà des seuls indicateurs quantitatifs mesurés ici.</p>
 </section>
 <section id="limites" class="level2">
 <h2 class="anchored" data-anchor-id="limites">Limites</h2>
@@ -257,11 +277,9 @@ window.Quarto = {
 </section>
 <section id="conclusion" class="level2">
 <h2 class="anchored" data-anchor-id="conclusion">Conclusion</h2>
-<p><strong>À FAIRE</strong></p>
-<ul>
-<li><p>Prédiction : Angine = première fois que ça arrive pas de texte, donc populaire.</p></li>
-<li><p>J’ai eu énormément de plaisir à utiliser les outils et à me faire l’idée sur ces derniers. J’ai adoré GitHub et Positron.</p></li>
-</ul>
+<p>À l’aide de ce travail, on peut maintenant comprendre <em>pourquoi Angine de Poitrine a gagné le Félix de la Chanson de l’année en 2026 à l’ADISQ</em>. En effet, c’est probablement en raison de la qualité de ses paroles, de ses rimes et de la complexité des mots utilisés.</p>
+<p>Évidemment, cette déclaration est complètement fausse. Il est clair que sa popularité internationale, ses mélodies microtonales originales, sa direction artistique éclectique et sa position symbolique dans le milieu québécois musical ont eu un impact sur la décision du jury. Ce projet démarre de l’intuition que la popularité d’une chanson serait la variable qui exerce la plus grande influence sur les résultats. Il serait intéressant de concevoir un projet de recherche complet, étant donné l’impact majeur de reconnaissance du milieu que les galas comme l’ADISQ ont sur la carrière d’un artiste en nomination.</p>
+<p>D’abord, j’ai eu énormément de plaisir à utiliser les différents outils. Avant le début de ce cours, jamais je n’aurais pensé être en mesure de comprendre <em>GitHub</em> et <em>Positron</em>. Je vois totalement la pertinence dans le cadre d’une recherche scientifique (et même en dehors). J’ai vraiment l’impression de contrôler davantage mon environnement. À la fois l’IA rend cette compréhension possible, il reste que j’ai souvent des signaux d’alertes. Cependant, ce cours et ce projet m’ont permis de mettre mes mains sur ce-dernier. Tout au long de mon baccalauréat, j’ai évité l’IA et ses nombreux outils qui en découlent. Je suis heureux d’avoir testé mes réflexes dans un milieu formalisé comme ce cours.</p>
 </section>
 </section>
 <section id="choix-des-outils" class="level1">
@@ -275,18 +293,47 @@ window.Quarto = {
 <li><strong>Transparence et réplicabilité :</strong></li>
 <li><strong>Adaptabilité et flexibilité :</strong></li>
 </ul>
-<section id="outils-utilisés-note-active" class="level2">
-<h2 class="anchored" data-anchor-id="outils-utilisés-note-active">Outils utilisés (note active)</h2>
-<p>X1 et X2 c’est de voir lequel a le plus d’impact finalement (la popularité ou le texte ?)</p>
-<p><strong>GitHub</strong> : itératif et incrémental, transparence des données et des versions. J’ai vraiment adoré travail avec Github !</p>
 </section>
-</section>
-<section id="références" class="level1">
-<h1>Références</h1>
-<p>Bibliographie (exportée depuis Zotero).</p>
+<section id="références" class="level1 unnumbered">
+
+
 </section>
 
-</main>
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" role="doc-bibliography" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">Références</h2><div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-aguiar_playlisting_2021" class="csl-entry" role="listitem">
+Aguiar, Luis, Joel Waldfogel, et Sarah Waldfogel. 2021. <span>«&nbsp;Playlisting favorites: <span>Measuring</span> platform bias in the music industry&nbsp;»</span>. <em>International Journal of Industrial Organization</em> 78 (juillet): 102765‑65. <a href="https://doi.org/10.1016/j.ijindorg.2021.102765">https://doi.org/10.1016/j.ijindorg.2021.102765</a>.
+</div>
+<div id="ref-budzinski_culturally_2016" class="csl-entry" role="listitem">
+Budzinski, Oliver, et Julia Pannicke. 2016. <span>«&nbsp;Culturally biased voting in the <span>Eurovision</span> <span>Song</span> <span>Contest</span>: <span>Do</span> national contests differ?&nbsp;»</span> <em>Journal of Cultural Economics</em> 41: 343‑78. <a href="https://doi.org/10.1007/s10824-016-9277-6">https://doi.org/10.1007/s10824-016-9277-6</a>.
+</div>
+<div id="ref-budzinski_does_2022" class="csl-entry" role="listitem">
+Budzinski, Oliver, et Julia Pannicke. 2022. <span>«&nbsp;Does popularity matter in a <span>TV</span> song competition? <span>Evidence</span> from a national music contest&nbsp;»</span>. <em>Creative Industries Journal</em> 17 (novembre): 504‑24. <a href="https://doi.org/10.1080/17510694.2022.2147332">https://doi.org/10.1080/17510694.2022.2147332</a>.
+</div>
+<div id="ref-lee_music_2018" class="csl-entry" role="listitem">
+Lee, Junghyuk, et Jong‐Seok Lee. 2018. <span>«&nbsp;Music <span>Popularity</span>: <span>Metrics</span>, <span>Characteristics</span>, and <span>Audio</span>-<span>Based</span> <span>Prediction</span>&nbsp;»</span>. <em>IEEE Transactions on Multimedia</em> 20 (mars): 3173‑82. <a href="https://doi.org/10.1109/tmm.2018.2820903">https://doi.org/10.1109/tmm.2018.2820903</a>.
+</div>
+<div id="ref-lussier_one_2014" class="csl-entry" role="listitem">
+Lussier, Martin. 2014. <span>«&nbsp;<span>“<span>One</span> for all …”</span>: <span>The</span> case of the <span>MIMIs</span> awards and their exemplarity of <span>Montréal</span>’s <span>“musiques émergentes”</span>&nbsp;»</span>. <em>Popular Music</em> 33 (janvier): 129‑45. <a href="https://doi.org/10.1017/s0261143013000561">https://doi.org/10.1017/s0261143013000561</a>.
+</div>
+<div id="ref-negro_whats_2022" class="csl-entry" role="listitem">
+Negro, Giacomo, Balázs Kovács, et Glenn Carroll. 2022. <span>«&nbsp;What’s <span>Next</span>? <span>Artists</span>’ <span>Music</span> after <span>Grammy</span> <span>Awards</span>&nbsp;»</span>. <em>American Sociological Review</em> 87 (juillet): 644‑74. <a href="https://doi.org/10.1177/00031224221103257">https://doi.org/10.1177/00031224221103257</a>.
+</div>
+<div id="ref-ollivier_snobs_2006" class="csl-entry" role="listitem">
+Ollivier, Michèle. 2006. <span>«&nbsp;Snobs and quétaines: prestige and boundaries in popular music in <span>Quebec</span>&nbsp;»</span>. <em>Popular Music</em> 25 (janvier): 97‑116. <a href="https://doi.org/10.1017/s0261143005000723">https://doi.org/10.1017/s0261143005000723</a>.
+</div>
+<div id="ref-radio-canada_angine_2026" class="csl-entry" role="listitem">
+Radio-Canada. 2026. <span>«&nbsp;Angine de <span>Poitrine</span> joue un morceau exclusif chez <span>Jimmy</span> <span>Fallon</span>&nbsp;»</span>. In <em>Radio-Canada</em>. Radio-Canada.ca. <a href="https://ici.radio-canada.ca/en-bref/90-17224/musique-tonight-show-etats-unis">https://ici.radio-canada.ca/en-bref/90-17224/musique-tonight-show-etats-unis</a>.
+</div>
+<div id="ref-schmutz_harmonizing_2018" class="csl-entry" role="listitem">
+Schmutz, Vaughn, et Alex Van Venrooij. 2018. <span>«&nbsp;Harmonizing <span>Forms</span> of <span>Legitimacy</span> in the <span>Consecration</span> of <span>Popular</span> <span>Music</span>&nbsp;»</span>. <em>American Behavioral Scientist</em> 65 (novembre): 83‑98. <a href="https://doi.org/10.1177/0002764218813607">https://doi.org/10.1177/0002764218813607</a>.
+</div>
+<div id="ref-siag_chanson_2026" class="csl-entry" role="listitem">
+Siag, Jean. 2026. <span>«&nbsp;Chanson populaire à <span>Angine</span> de <span>Poitrine</span>: « <span>La</span> pire des insultes », estime <span>Mario</span> <span>Pelchat</span>&nbsp;»</span>. <em>La Presse</em> (Québec), novembre. <a href="https://www.lapresse.ca/arts/musique/2026-11-09/chanson-populaire-a-angine-de-poitrine/la-pire-des-insultes-estime-mario-pelchat.php">https://www.lapresse.ca/arts/musique/2026-11-09/chanson-populaire-a-angine-de-poitrine/la-pire-des-insultes-estime-mario-pelchat.php</a>.
+</div>
+<div id="ref-watson_award_2006" class="csl-entry" role="listitem">
+Watson, Mary, et N. Anand. 2006. <span>«&nbsp;Award ceremony as an arbiter of commerce and canon in the popular music industry&nbsp;»</span>. <em>Popular Music</em> 25 (janvier): 41‑56. <a href="https://doi.org/10.1017/s0261143005000747">https://doi.org/10.1017/s0261143005000747</a>.
+</div>
+</div></section></div></main>
 <!-- /main column -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
