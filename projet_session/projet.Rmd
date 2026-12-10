@@ -1,5 +1,5 @@
 ---
-title: "Le Félix de la Chanson de l'année est remis à ... !"
+title: "Le Félix de la Chanson de l'année est remis à ..."
 author: "Antoine Desrosiers"
 date: "`r format(Sys.Date(), '%11 %12 %2026')`"
 lang: fr
@@ -21,27 +21,27 @@ outils numériques mobilisés à chaque étape du cycle de recherche.
 
 ## Question de recherche
 
-Le 8 novembre dernier, *Angine de Poitrine* a mis feu aux différents médias québécois lorsque le groupe a mis les mains sur le *Félix de la Chanson de l'Année* lors de la cérémonie de l'ADISQ 2026. En effet, malgré que leur chanson "Fabienk" n'a qu'un mot propre "*Sébastien*" dans leur chanson, leur nomination a tout de même été admise. De grands chanteur comme *Mario Pelchat* et de multiples commentateurs médiatiques ont levé le voile sur ce scandale ! (XXX) Selon eux, ce n'est pas une chanson réellement francophone de qualité. Bien que le groupe a ammassé des millions de streams et une popularité internationale, dont notamment une participation au *Talk Show* populaire de *Jimmy Fallon* le 14 septembre dernier (XXX), une bonne partie du public québécois ont tout de même trouvé le moyen de critiquer les deux saguenéens de provenance intergalactique, né il y a 333 an.
+Le 8 novembre dernier, *Angine de Poitrine* a mis feu aux différents médias québécois lorsque le groupe a mis les mains sur le *Félix de la Chanson de l'année* lors de la cérémonie de l'ADISQ 2026. En effet, malgré que leur chanson "Fabienk" ne contient qu'un mot propre ("*Sébastien*") dans leur chanson, leur nomination a tout de même été admise. De grands chanteurs québécois comme *Mario Pelchat* et de multiples commentateurs médiatiques ont levé le voile sur ce scandale (XXX)! Selon eux, ce n'est pas une chanson francophone de qualité et ne mériterait pas d'être en nomination. Bien que le groupe ait ammassé des millions de streams et une popularité internationale, dont notamment une participation au *Talk Show* populaire de *Jimmy Fallon* le 14 septembre dernier (XXX), une grand nombre de québécois ont tout de même critiqué les deux saguenéens de provenance intergalactique, né il y a 333 an.
 
-En regardant les lauréats des années précédentes, on peut y voir les chansons : "La fin du show" des *Cowboys Fringants*, mais aussi "À ma manière" de *Roxane Bruneau*. La deuxième artiste n'est pas reconnue pour la qualité de ses textes, mais plutôt pour sa performance vocale et sa personnalité excentrique. Cela m'a mené à ma question : *La popularité d'une chanson explique-t-elle sa victoire à la catégorie Chanson de l'année de l'ADISQ ?* Ce micro projet de recherche est une tentative de requestionner cette croyance partagée que le *Félix de la Chanson de l'Année* à l'ADISQ au Québec récompense la meilleure chanson (qualité de son textes, sa mélodie et les scores des critiques). Si on élargit le cadre conceptuel, je discute des critères formels de récompenses dans un secteur artistique fondé par la subjectivité des acteurs sociaux et du jury.
+Parmi les lauréats des éditions précédentes, on peut y voir les chansons : "La fin du show" des *Cowboys Fringants*, mais aussi "À ma manière" de *Roxane Bruneau*. La deuxième artiste n'est pas reconnue pour la qualité de ses textes, mais plutôt pour sa performance vocale et sa personnalité excentrique. Cela m'a mené à ma question : *La popularité d'une chanson explique-t-elle sa victoire à la catégorie "Chanson de l'année" de l'ADISQ ?* Ce micro projet de recherche fictif est une tentative de requestionner cette croyance partagée que le *Félix de la Chanson de l'année* à l'ADISQ au Québec récompense la meilleure chanson (qualité de son textes, sa mélodie et les scores des critiques). Si on élargit le cadre conceptuel, je discute des critères formels de récompenses dans un secteur artistique fondé par la subjectivité des acteurs sociaux et du jury.
 
 ## Revue de la littérature
 
-La littérature sur les prix musicaux suggère que la popularité aide à gagner, sans toutefois suffire. Aux *Grammy*, la soirée de prix et de récompenses la plus importante en Amérique du Nord, les albums restés plus longtemps aux palmarès ont davantage de chances de l'emporter, mais la critique et l'ancienneté dans le champ, soit le style musical de l'album, comptent pour le choix du jury (Schmutz et Van Venrooij, 2018). Au Québec, Ollivier (2006) montre que les honneurs symboliques avantagent certains artistes, notamment des auteurs-compositeurs-interprètes jugés plus légitimes. Ainsi, leur prestige préalable à la soirée de récompense influencerait leur chance de gagner un prix ou d'être nominé dans une catégorie. Dans une lignée similaire, Lussier (2014) décrit les galas comme des instances qui mettent en visibilité ce qui mérite d'être valorisé. Un écart entre popularité marchande et victoire symbolique est donc plausible.
+La littérature sur les prix musicaux suggère que la popularité aide à gagner, sans toutefois suffire. Aux *Grammys*, la soirée de prix et de récompenses la plus importante en Amérique du Nord, les albums restés plus longtemps aux palmarès ont davantage de chances de l'emporter, mais la critique et l'ancienneté dans le champ, soit le style musical de l'album, comptent pour le choix du jury (Schmutz et Van Venrooij, 2018). Au Québec, Ollivier (2006) souligne que les honneurs symboliques avantagent certains artistes, notamment des auteurs-compositeurs-interprètes (ACI) jugés plus légitimes. Ainsi, leur prestige préalable à la soirée de récompense influencerait leur chance de gagner un prix ou d'être en nomination dans une catégorie. Dans une lignée similaire, Lussier (2014) décrit les galas comme des instances qui mettent en visibilité ce qui mérite d'être valorisé. Un écart entre popularité marchande et victoire symbolique est donc plausible.
 
-De l'autre côté, dans un concours muscial national télévisé en Allemagne, le succès au classement et la présence médiatique d'un artiste avant le vote influencent positivement son résultat de gagner un concours (Budzinski et Pannicke, 2022). Deux précautions s'imposent. D'abord, la popularité se mesure de plusieurs façons (ventes, palmarès, écoutes, exposition radio) et varie dans le temps (Lee et Lee, 2018; Aguiar et al., 2021). Ensuite, un prix peut lui-même accroître la demande, ce qui complique l'interprétation d'une corrélation (Watson et Anand, 2006; Negro et al., 2022).
+De l'autre côté, dans un concours muscial national télévisé en Allemagne, le succès au classement et la présence médiatique d'un artiste avant le vote influencent positivement son résultat de gagner (Budzinski et Pannicke, 2022). Deux précautions s'imposent. D'abord, la popularité se mesure de plusieurs façons (ventes, palmarès, écoutes, exposition radio) et varie dans le temps (Lee et Lee, 2018; Aguiar et al., 2021). Ensuite, un prix peut lui-même accroître la demande, ce qui complique l'interprétation d'une corrélation (Watson et Anand, 2006; Negro et al., 2022).
 
-La littérature discute d'albums et de concours mettant en vedette un artiste comme à l'Eurovision par exemple (Budzinski et Pannicke, 2022). Aucune étude consultée dans le cadre de ce projet ne compare les gagnants de l'ADISQ aux autres finalistes à l'aide d'une mesure de popularité antérieure au vote. Dans ce cadre, le projet discute d'un prix basé sur une chanson précise plutôt que sur un prix basé sur la carrière d'un artiste ou de sa direction artistique pour un projet englobant, comme un album ou une tournée.
+La littérature discute d'albums et de concours mettant en vedette un artiste comme à l'Eurovision (Budzinski et Pannicke, 2022). Aucune étude consultée dans le cadre de ce projet ne compare les gagnants de l'ADISQ aux autres finalistes à l'aide d'une mesure de popularité antérieure au vote. Ce projet discute d'un prix basé sur une chanson précise plutôt que sur un prix basé sur la carrière d'un artiste ou de sa direction artistique pour un projet englobant, comme un album ou une tournée.
 
-## Hypothèse
+## Théorie et Hypothèse
 
-Bien que la croyance partagée veut que le *Félix de la Chanson de l’Année* récompense la meilleure chanson en terme de qualité (arrangements, texte, mélodie), ce serait plutôt un concours de popularité. La popularité ne refère pas ici à l'artiste, mais vise plutôt les résultats statistiques de la chanson (streams, spin radio, vues sur un vidéoclip).
+Bien que la croyance partagée veut que le *Félix de la Chanson de l’année* récompense la meilleure chanson en terme de qualité (arrangements, texte, mélodie), ce serait plutôt un concours de popularité. La popularité ne refère pas ici à l'artiste, mais vise plutôt les résultats statistiques de la chanson (streams, spin radio, vues sur un vidéoclip).
 
-Puisque la popularité préalable favorise inéquivoquement les chances de victoire dans différent concours ou prix-récompenses, je formule une hypothèse dans le cadre d'un prix basé sur une unité d'analyse, soit une chanson. 
+Puisque la popularité préalable favorise inéquivoquement les chances de victoire dans différent concours ou prix-récompenses, je formule deux hypothèses dans le cadre d'un prix basé sur une unité d'analyse, soit une chanson. 
 
 - **H1** : la chanson gagnante est la plus populaire parmi les nominations d'une même année.
-- **H2** : les chansons nominées se classent dans le top 10 des chansons les plus populaires de l'année. *(La nomination ADISQ est composée de 10 chansons)*
-- **H0** : la chanson gagnante n'est pas la plus populaire parmi les nominations d'une même année.
+- **H2** : les chansons en nomnation à l'ADISQ se classent dans les 10 chansons les plus écoutées de l'année.
+- **H0** : la chanson gagnante n'est pas la plus populaire parmi les nominations d'une même année et les chansons en nomination de figurent pas parmi les 10 chansons les plus écoutées de l'année.
 
 ## Outils utilisés
 
@@ -63,22 +63,24 @@ https://consensus.app/search/popularite-et-victoire-chanson/eDdGEtqiQj2T8IHWD5oE
 
 ## Méthodologie
 
-La population de cette étude sont les chansons francophones québécoises nomminées dans la catégorie "Chanson de l'année" pour le gala de l'ADISQ depuis sa création en 1979, ainsi que toutes les chansons francophones québécoises issues du top 10 des chansons les plus populaires de l'année (publiée la même année) depuis 1979. Totalisant ainsi 417 nominations à l'ADISQ et 450 chansons pour corpus de chansons du classement d'écoute de l'année entre 1979 et 2024. Dans le cadre de cette évaluation, le corpus a été réduit à une seule année, soit 2024. Cela totalise un corpus de 10 nominations à l'ADISQ et 10 chansons issues du classement global. Évidemment, cet échantillon contient une limite majeure : elle n'est pas longitudinale, donc elle ne compare pas plusieurs années. Dans le cadre de cette évaluation, seulement les données de l'année 2024 seront récoltées.
+La population de cette étude sont les chansons francophones québécoises en nomination dans la catégorie "Chanson de l'année" pour le gala de l'ADISQ depuis sa création en 1979, ainsi que toutes les chansons francophones québécoises issues du "top 10" des chansons les plus populaires de l'année (publiée la même année) depuis 1979. Cela totalise 417 nominations à l'ADISQ et 450 chansons issues du classement d'écoute de l'année entre 1979 et 2024. Dans le cadre de cette évaluation, seulement les données de l'année 2024 seront récoltées pour obtenir un corpus très réduit et non-significatif. Cela totalise un corpus de 10 nominations à l'ADISQ et 10 chansons issues du classement global d'écoutes. Évidemment, cet échantillon contient une limite majeure : il n'est pas de type comparative, donc il ne compare pas les données de plusieurs années, et il est beaucoup trop petit.
 
-Il y a deux variables explicatives dans le schéma conceptuel. X1 : Popularité de la chanson et X2 : Qualité de la chanson. La variable dépendante (Y) est le résultat de la nomination (lauréat ou refus). Le but étant de vérifier si X2 a un impact sur le résultat ou X1 a elle-seule pour mener à Y.
+Il y a deux variables explicatives dans le schéma conceptuel. X1 : Popularité de la chanson et X2 : Qualité des paroles la chanson. La variable dépendante (Y) est le résultat de la nomination (lauréat ou refus). Le but étant de vérifier si X2 a un impact sur le résultat ou X1 a elle-seule peut mener à Y.
 
-Leurs indicateurs dans le tableau vont ainsi : statistiques d'écoutes par les streams sur la plateforme *Spotify* (X1) et la qualité des paroles de la chanson (échelle 1-10) (X2). Dans un idéal-type, le score de X2 basé sur la qualité des paroles de la chanson serait codé par moi pour 3 chansons et le reste du corpus serait ensuite codé par l'IA, selon ma grille de codage. Cependant, en raison de manque de temps pour ce projet fictif, j'ai décidé de co-construire la grille de codage avec Gemini (mes indicateurs et ses calculs) et attribué l'entièreté des paroles à analyser à Gemini.
+Leurs indicateurs dans le tableau vont ainsi : (X1) statistiques d'écoutes par les streams sur la plateforme *Spotify*, et (X2) la qualité des paroles de la chanson (échelle 1-10). Dans un idéal-type, le score de X2 basé sur la qualité des paroles de la chanson serait codé par moi pour 3 chansons et le reste du corpus serait ensuite codé par l'IA, selon ma grille de codage. Cependant, en raison du manque de temps pour ce projet fictif, j'ai décidé de co-construire la grille de codage avec Gemini (mes indicateurs et ses calculs) et attribué l'entièreté des paroles à analyser à Gemini.
 
-J'ai d'abord perdu le contrôle : Gemini a fait une grille trop complexe de calcul que je ne pouvais produire par moi-même. J'ai donc simplifié la grille à seulement deux dimensions : la qualité des rimes et la complexité des mots. Le calcul est démontré dans la prochaine section.
+J'ai d'abord perdu le contrôle : Gemini a fait une grille trop complexe de calcul que je ne pouvais produire par moi-même. J'ai donc simplifié la grille à seulement deux dimensions : la qualité des rimes et la complexité des mots. Le calcul est démontré dans la prochaine section. Encore une fois, il est clair que la grille obtenue n'est pas représentative ou assez bien conçue selon les critères de rigueur scientifiques, mais dans le cadre de ce projet, elle me semble efficace. Malgré que Gemini peut sembler faire un bon travail, même pour répliquer le calcul, la grille de codage devrait être conçue à sa base par un chercheur, puis peaufinée par l'IA, et non l'inverse.
 
-## Outil choisi
+## Outils utilisés
 
 Présentez l'outil (Factiva, Eureka, API, extraction Web en R, questionnaire, etc.)
 et justifiez ce choix.
 
-**Gemini 4 Neon** : Extraction des nominations de la chanson de l'année et la chanson populaire de l'année à partir de la base de données ADISQ trouvée sur le web.
+**Gemini 4 Neon** : Extraction du corpus global des nominations de "la chanson de l'année" et de "la chanson populaire de l'année" entre 1979 et 2024 à partir de la base de données ADISQ trouvée sur le web.
 
-**API de Chartmetrics** : mais je n'avais pas l'accès.
+**Excel** : 
+
+# Données
 
 ## Procédure de collecte
 
@@ -95,18 +97,29 @@ Afin d'évaluer la qualité textuelle des chansons (X2), j'ai conçu une grille 
 
 La qualité des rimes (5 points) évalue chaque fin de vers selon une échelle simple à trois niveaux : 0 point pour une rime facile en -er/-é, une répétition ou une absence de rime ; 1 point pour une rime standard ; et 2 points pour une rime riche ou originale, le total étant ramené sur 5. La complexité des mots (5 points) attribue une note de 1 à 5 selon la proportion de mots pleins qui sortent du vocabulaire courant de base (de moins de 10 % pour 1 point jusqu'à 40 % et plus pour 5 points). Cette grille sera appliquée de manière uniforme par l'IA afin de calculer le score final sur 10 de chacune des chansons à l'étude.
 
-# Analyse et visualisation des données
-
-## Outil utilisé
+## Outils utilisés
 
 Présentez l'outil (R, Excel, Tableau, etc.) et comment vous vous en êtes servi.
 
-**R** :
-**Numbers** : 
-**Gemini** :
-**Word** : corpus des textes des 10 chansons dans un seul fichier.
-**Whisper** : Inefficace dans ce contexte
-**rvest** : Inefficace dans le contexte de retranscription de paroles. Problème éthique et technique dans le cadre de ce projet pour dépasser le paywall.
+- **R** : Tableaux (matrix et variables)
+
+- **Numbers** : 
+
+- **Gemini** :
+
+- **Wayback Machine** : Utile pour retracer (une capture d'écran) un site web à une période donnée. Le site est accessible gratuitement. Il n'est pas compatible avec les différents outils vu en classe et n'est pas populaire dans le domaine des sciences sociales, malgré une grande communauté d'utilisateur. Sa réplicabilité et transparence sont très faciles à tracer, étant donnée que c'est seulement une recherche de capture d'écran de sites web à une période donnée. L'outil est aussi encadré par le volontariat des utilisateurs; ce n'est pas une compagnie privée. Dans le cadre de ce projet, puisque les pages Spotify des artistes québécois ne sont pas très populaires, aucun utilisateur n'a effectué de captures d'écran aux dates voulues dans le cadre de cette étude. Pour des artistes plus populaires (artistes en nominations aux Grammys), cet outil serait d'autant plus utile.
+
+- **MyStreamCount** : Utile pour retracer les streams d'une chanson à une période donnée. L'outil est disponible gratuitement et offre même son API. Pour une utilisation avancée, il est aussi possible de payer un abonnement. Il n'est pas utilisé dans le domaine des sciences sociales et n'a pas une grande communauté d'utilisateur. Cependant, c'est un logiciel propriétaire issue d'une compagnie privée : la transparence et la réplicabilité est donc mitigée. Dans le cadre ce projet, puisque les pages Spotify des artistes québécois ne sont pas très populaires, aucun utilisateur n'a extrait les données aux dates voulues dans le cadre de cette étude. Pour des artistes plus populaires (artistes en nominations aux Grammys), cet outil serait d'autant plus utile.
+
+- **API de Chartmetrics** : mais je n'avais pas l'accès.
+
+- **Word** : Corpus des textes des 10 chansons dans un seul fichier.
+
+- **Whisper** : Inefficace dans ce contexte
+
+- **rvest** : Inefficace dans le contexte de retranscription de paroles. Problème éthique et technique dans le cadre de ce projet pour dépasser le paywall.
+
+# Analyse et visualisation des données
 
 ## Résultats
 
@@ -130,16 +143,25 @@ Graphique de régression complètement effectué par Gemini. Il a été créé p
 
 ![Probabilité prédite de victoire selon la popularité (X1) et les paroles (X2)](images/graphique_regression_logistique_adisq2024.png)
 
+## Outils utilisés
+
+Présentez l'outil (R, Excel, Tableau, etc.) et comment vous vous en êtes servi.
+
+- **R**, **tidyverse**, **ggplot**, **deplyr**, *XXX*: Graphiques
+
+- **Positron** : Pour utilisation language R et Markdown.
+
+- **Gemini** : Assistance aux graphiques
+
 # Discussion
 
 ## Résultats et hypothèse
 
 L'hypothèse est-elle confirmée, infirmée ou nuancée ? Quelles sont les limites ?
 
-
 Conclusion : comparaison du classement **(Figure 1)** et **(Figure 3)** et qui aurait dû gagner. La **(Figure 2)** démontre vrai stats, donc peut-être que ça été respecté, mais il y avait X chansons qui n'étaient pas présente à l'ADISQ en nomination.
 
-**Limites :**
+## Limites
 
 - Prédiction : Angine = première fois que ça arrive pas de texte, donc populaire.
 
@@ -155,11 +177,12 @@ Conclusion : comparaison du classement **(Figure 1)** et **(Figure 3)** et qui a
 
 -	Prédiction pour gagner « la chanson de l’année » à l’ADISQ ?
 
-
-## Choix des outils
+# Choix des outils
 
 Expliquez vos choix selon vos valeurs, votre philosophie ou vos besoins, en vous
 appuyant sur les critères vus en classe :
+
+Je pourrais faire un grand tableau de comparaison. J'ai aussi décrit chacun des outils dans les sections précédantes. Donc peut-être tableau + disscussion sur les résultats !
 
 - **Accessibilité :**
 - **Communauté d'utilisateurs :**
@@ -168,13 +191,11 @@ appuyant sur les critères vus en classe :
 - **Transparence et réplicabilité :**
 - **Adaptabilité et flexibilité :**
 
-# Outils utilisés (note active)
+##  Outils utilisés (note active)
 
 X1 et X2 c'est de voir lequel a le plus d'impact finalement (la popularité ou le texte ?)
 
-GitHub : itératif et incrémental, transparence des données et des versions.
-
-Positron : pour utilisation language R et Markdown.
+**GitHub** : itératif et incrémental, transparence des données et des versions. J'ai vraiment adoré travail avec Github !
 
 
 # Références
