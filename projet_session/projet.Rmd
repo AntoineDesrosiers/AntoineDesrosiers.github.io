@@ -183,15 +183,26 @@ D'abord, j'ai eu énormément de plaisir à utiliser les différents outils. Ava
 
 # Choix des outils
 
-Expliquez vos choix selon vos valeurs, votre philosophie ou vos besoins, en vous
-appuyant sur les critères vus en classe :
-Je pourrais faire un grand tableau de comparaison. J'ai aussi décrit chacun des outils dans les sections précédantes. Donc peut-être tableau + disscussion sur les résultats !
+Expliquez vos choix selon vos valeurs, votre philosophie ou vos besoins, en vous appuyant sur les critères vus en classe :
 
-- **Accessibilité :**
-- **Communauté d'utilisateurs :**
-- **Popularité dans mon domaine :**
-- **Compatibilité avec d'autres outils :**
-- **Transparence et réplicabilité :**
-- **Adaptabilité et flexibilité :**
+### Tableau des outils selon les critères du cours
+
+| Outil | Accessibilité | Communauté d’utilisateurs | Popularité dans mon domaine | Compatibilité avec d’autres outils | Transparence et réplicabilité | Adaptabilité et flexibilité |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Claude Sonnet 5.5** | Freemium / Payant | Très grande | Très grande | Très grande | Faible (boîte noire) | Très élevée |
+| **Consensus** | Freemium / Payant | Moyenne et spécialisée | Croissante en recherche | Très bonne | Très élevée | Très élevée |
+| **Zotero** | Gratuit, code ouvert | Très grande | Très populaire | Excellente | Très élevée | Élevée (extensions) |
+| **GitHub** | Gratuit (base) | Immense | Standard en sciences | Excellente | Maximale (historique complet) | Très élevée |
+| **Gemini 4 Neon** | Freemium / Payant | Très grande | Très populaire | Très grande | Faible (boîte noire) | Très élevée |
+| **Excel** | Payant (licence) | Immense | Très populaire | Bonne | Moyenne | Bonne |
+| **Numbers** | Payant (licence) | Immense | Très populaire | Bonne | Moyenne | Bonne |
+| **Word** | Payant (licence) | Immense | Très populaire | Bonne | Moyenne | Moyenne |
+| **Wayback Machine** | Gratuit | Grande | Faible | Faible | Élevée | Faible |
+| **MyStreamCount** | Gratuit / API payante | Petite | Très faible | Bonne (via API) | Mitigée (compagnie privée) | Faible (très ciblé) |
+| **Chartmetrics (API)** | Coût élevé | Moyenne | Très faible | Bonne (via API) | Bonne | Bonne |
+| **Whisper** | Gratuit, code ouvert| Très grande | Croissante | Bonne | Élevée | Très bonne |
+| **rvest (R)** | Gratuit, code ouvert | Grande (communauté R) | Populaire | Excellente (écosystème R) | Très élevée | Élevée |
+| **R (et packages)** | Gratuit, code ouvert | Immense | Standard | Excellente | Maximale (code reproductible) | Très élevée |
+| **Positron** | Gratuit, code ouvert | En croissance | Émergente (remplace RStudio) | Excellente | Très élevée | Très élevée |
 
 # Références
