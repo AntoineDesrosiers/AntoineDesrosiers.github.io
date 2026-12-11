@@ -45,17 +45,9 @@ Puisque la popularité préalable favorise inéquivoquement les chances de victo
 
 ## Outils utilisés
 
-Pourquoi et comment (recherche d'articles, mots-clés, etc.)
+- **Claude Sonnet 5.5 :** Un des meilleurs modèles gratuits de langage développé par *Anthropic*, utilisé à l'étape initiale de la problématisation pour explorer l'angle sociologique du sujet, structurer mes idées et peaufiner la formulation de ma question de recherche autour du lien entre popularité et victoire à l'ADISQ. Étant donné que j'ai maintenant la version "pro" de *Gemini*, j'ai écarté les modèles de *Claude* dans le cadre de ce projet.
 
-- **Claude Sonnet 5.5 :** Question de recherche
-
-- **Consensus :** Courte revue de la littérature : 
-
-Le prompt : 
-La popularité d'une chanson explique-t-elle sa victoire à la catégorie Chanson de l'année de l'ADISQ ?;
-Les chansons gagnantes de l’ADISQ étaient-elles plus populaires que les autres finalistes avant le vote ?
-
-https://consensus.app/search/popularite-et-victoire-chanson/eDdGEtqiQj2T8IHWD5oEOg/?utm_source=share&utm_medium=clipboard
+- **Consensus :** L'un des moteurs de recherche propulsé par l'IA les plus en vogue dans le domaine des sciences sociales qui repère et synthétise des articles scientifiques évalués par les pairs. Avec l'Université Laval, nous avons accès à la version payante de l'outil, entraînant une compatibilité accrue et une meilleure réplicabilité et transparence. Il a été utilisé pour effectuer une courte revue de la littérature exploratoire à partir de deux requêtes ciblées (sur le lien entre popularité et victoire à l'ADISQ). Les deux synthèses générées ont permis d'identifier les études clés (ensuite importées dans *Zotero*) et sont archivées sur *GitHub* dans le dossier `data` par souci de transparence.
 
 - **Zotero :** L'outil est très populaire dans le domaine des sciences sociales pour organiser des sources et consolier une bibliographie. C'est un des outils les plus fiables pour classer ses fichiers et articles scientifiques, étant un logiciel complètement libre avec un code source ouvert. Une très grande communauté continue d'améliorer cet outil. Il est utilisé dans cette recherche pour le format de la bibliographie et la lecture des articles trouvés par *Consensus*.
 
@@ -69,18 +61,15 @@ La population de cette étude sont les chansons francophones québécoises en no
 
 Il y a deux variables explicatives dans le schéma conceptuel. $X_1$ : Popularité de la chanson et $X_2$ : Qualité des paroles la chanson. La variable dépendante $Y$ est le résultat de la nomination (lauréat ou refus). Le but étant de vérifier si $X_2$ a un impact sur le résultat ou $X_1$ a elle-seule peut mener à $Y$.
 
-Leurs indicateurs dans le tableau vont ainsi : $X_1$ statistiques d'écoutes par les streams sur la plateforme *Spotify*, et $X_2$ la qualité des paroles de la chanson (échelle 1-10). Dans un idéal-type, le score de $X_2$ basé sur la qualité des paroles de la chanson serait codé par moi pour 3 chansons et le reste du corpus serait ensuite codé par l'IA, selon ma grille de codage. Cependant, en raison du manque de temps pour ce projet fictif, j'ai décidé de co-construire la grille de codage avec Gemini (mes indicateurs et ses calculs) et attribué l'entièreté des paroles à analyser à Gemini.
+Leurs indicateurs dans le tableau vont ainsi : $X_1$ statistiques d'écoutes par les streams sur la plateforme *Spotify*, et $X_2$ la qualité des paroles de la chanson (échelle 1-10). Dans un idéal-type, le score de $X_2$ basé sur la qualité des paroles de la chanson serait codé par moi pour 3 chansons et le reste du corpus serait ensuite codé par l'IA, selon ma grille de codage. Cependant, en raison du manque de temps pour ce projet fictif, j'ai décidé de co-construire la grille de codage avec *Gemini* (mes indicateurs et ses calculs) et attribué l'entièreté des paroles à analyser à *Gemini*.
 
-J'ai d'abord perdu le contrôle : Gemini a fait une grille trop complexe de calcul que je ne pouvais produire par moi-même. J'ai donc simplifié la grille à seulement deux dimensions : la qualité des rimes et la complexité des mots. Le calcul est démontré dans la prochaine section. Encore une fois, il est clair que la grille obtenue n'est pas représentative ou assez bien conçue selon les critères de rigueur scientifiques, mais dans le cadre de ce projet, elle me semble efficace. Malgré que Gemini peut sembler faire un bon travail, même pour répliquer le calcul, la grille de codage devrait être conçue à sa base par un chercheur, puis peaufinée par l'IA, et non l'inverse.
+J'ai d'abord perdu le contrôle : *Gemini* a fait une grille trop complexe de calcul que je ne pouvais produire par moi-même. J'ai donc simplifié la grille à seulement deux dimensions : la qualité des rimes et la complexité des mots. Le calcul est démontré dans la prochaine section. Encore une fois, il est clair que la grille obtenue n'est pas représentative ou assez bien conçue selon les critères de rigueur scientifiques, mais dans le cadre de ce projet, elle me semble efficace. Malgré que *Gemini* peut sembler faire un bon travail, même pour répliquer le calcul, la grille de codage devrait être conçue à sa base par un chercheur, puis peaufinée par l'IA, et non l'inverse.
 
 ## Outils utilisés
 
-Présentez l'outil (Factiva, Eureka, API, extraction Web en R, questionnaire, etc.)
-et justifiez ce choix.
+**Gemini 4 Neon** : Modèle IA développé par *Google* et mobilisé comme assistant méthodologique et technique à plusieurs étapes clés du projet. Dans la phase de collecte, il a d'abord servi à extraire et structurer automatiquement le corpus global des 417 nominations ("Chanson de l'année" et "Chanson populaire de l'année", 1979–2024) à partir du document PDF officiel de l'ADISQ vers un format tabulaire exploitable.
 
-**Gemini 4 Neon** : Extraction du corpus global des nominations de "la chanson de l'année" et de "la chanson populaire de l'année" entre 1979 et 2024 à partir de la base de données ADISQ trouvée sur le web.
-
-**Excel** : XXX
+**Excel** : Utilisé pour structurer et nettoyer le corpus initial des 10 chansons en nomination à l'ADISQ 2024 à partir du tableau global (417 nominations entre 1979 et 2024). Il a servi à trier manuellement les données, à centraliser les streams simulés ainsi que les scores de la grille de codage et à préparer les fichiers finaux pour leur importation dans R. Je l'ai choisi puisque je suis habitué d'utiliser la suite *Office*. Cependant, il est clair que j'aurais pu (et dû!) opter de le faire directement sur *Positron* à l'aide de *R* pour une meilleure compatibilité et transparence.
 
 # Données
 
@@ -88,7 +77,7 @@ et justifiez ce choix.
 
 Pour mesurer la popularité d'une chanson dans le cadre de sa nomination à l'ADISQ 2024, j'ai besoin de son nombre de streams la journée du gala, soit le 3 novembre 2024. Toutefois, *Spotify* ne rend pas disponible le nombre de streams à une période donnée. Des outils comme *Wayback Machine* ou *MyStreamCount* sont utiles, mais dans le contexte hermétique du Québec, les chansons ne sont pas assez populaires et donc, ne sont pas mesurées par ces plateformes. En effet, il n'y a pas l'historique complet des chansons, mais seulement quelques points dans le temps, voir aucun. *Chartmetrics* est un meilleur outil dans cette optique, car il surveille les données en profondeur, même pour les artistes issues de scènes alternatives ou à l'exterieur des États-Unis. Les développeurs offrent même la possibilité de louer l'API pendant une période donnée. Cependant, le prix à l'utilisation est déraisonnable dans le cadre de cette évaluation. Dû à la barrière de coût, je ne peux pas vérifier si les streams des chansons en nomination à l'ADISQ ou celles issues du top 10 des chansons les plus populaires au Québec sont comptabilisés de manière rigoureuse. Il y a donc ici un problème d'accès aux données, de transparence et de réplicabilité. C'est pourquoi, après discussion avec le professeur, il a été établi que les données pour la variable $X_1$ seraient randomisés avec l'IA. Ce projet de session ne repose donc pas sur des faits observables; il est purement fictif. J'ai hésité de faire une tentative avec l'outil *rvest* pour passer le paywall de *Chartmetrics*, mais j'ai dérivé de cette solution pour deux raisons : (a) je ne détiens pas les compétences en extraction de données web - je devrais trop m'appuyer sur l'IA; (b) il y a un problème éthique quant au vol de données privées.
 
-La première étape de la collecte de données fut de créer un classeur Excel à partir des 10 nominations dans la catégorie "Chanson de l'année" à l'ADISQ 2024 ($n = 10$). Après une recherche très rapide sur Google, on y trouve un tableau qui comptabilise l'entièreté des nominations à l'ADISQ entre 1979 et 2024 (disponible sur *GitHub* dans `data`). J'ai extrait mes 10 chansons avec *command-F* et effectué le tri à la main dans Excel. La deuxième étape de la collecte de donnée fut de randomiser les streams des chansons issues de mon corpus de 10 chansons en nomination à l'ADISQ en 2024. *Gemini 4 Neon* a généré les streams "de façon reproductible (distribution log-normale réaliste pour le marché québécois, graine aléatoire seed = 2024)". ***(voir Figure 1)***
+La première étape de la collecte de données fut de créer un classeur Excel à partir des 10 nominations dans la catégorie "Chanson de l'année" à l'ADISQ 2024 ($n = 10$). Après une recherche très rapide sur Google, on y trouve un tableau qui comptabilise l'entièreté des nominations à l'ADISQ entre 1979 et 2024 (disponible sur *GitHub* dans `data`). J'ai extrait mes 10 chansons avec *command-F* et effectué le tri à la main dans Excel. La deuxième étape de la collecte de donnée fut de randomiser les streams des chansons issues de mon corpus de 10 chansons en nomination à l'ADISQ en 2024. *Gemini* a généré les streams "de façon reproductible (distribution log-normale réaliste pour le marché québécois, graine aléatoire seed = 2024)". ***(voir Figure 1)***
 
 Ensuite, j'ai répertorié les 10 chansons les plus populaires sur la liste de lecture *Spotify* mise de l'avant par l'ADISQ en novembre 2024. Cette-dernière répertorie les chansons les plus écoutées selon leurs données à l'interne. Encore une fois, ces données comportent des limites : il peut y avoir des choix éditoriaux. Pour cette étude fictive et pour les mêmes raisons émises plus haut, ces données ont été collectées. Il vont permettre de tester $H_2$; comparer la popularité des chansons en nomination et celles qui figurent parmi les chansons les plus populaires sur *Spotify* mais qui ne figurent pas dans la catégorie à l'ADISQ. **Il est à important de noter que ces données ne sont pas les mêmes que pour la** ***Figure 1***. En effet, le graphique compare les nominations ainsi que le classement réel des 10 chansons les plus populaires de 2024 selon l'ADISQ. Cela sous-entend que les données des streams pour la comparaison n'ont pas été randomnisés. ***(voir Figure 2)***
 
@@ -103,25 +92,21 @@ Encore une fois, je précise que l'humain aurait dû passer sur au moins 3 des 1
 
 ## Outils utilisés
 
-Présentez l'outil (R, Excel, Tableau, etc.) et comment vous vous en êtes servi.
+- **Numbers** : Utilisé de façon ponctuelle pour ouvrir et vérifier le premier fichier CSV généré (séparateur virgule), car *Numbers* détecte automatiquement ce séparateur, contrairement à la configuration francophone d'*Excel* qui exige un point-virgule (;) ou un format .xlsx. Encore une fois, j'aurais pu faire mes démarches directement dans *Positron*.
 
-- **R** : Tableaux (matrix et variables)
-
-- **Numbers** : 
-
-- **Gemini** :
+- **Gemini 4 Neon** : Mobilisé à trois étapes clés de la préparation des données : (1) la génération reproductible des streams Spotify simulés pour les 10 chansons (distribution log-normale, seed = 2024) ; (2) la co-construction et le calibrage de la grille de codage (qualité des rimes et complexité lexicale) ; et (3) le codage automatisé des paroles des 10 chansons ainsi que la compilation du tableau final pour *R*.
 
 - **Wayback Machine** : Utile pour retracer (une capture d'écran) un site web à une période donnée. Le site est accessible gratuitement. Il n'est pas compatible avec les différents outils vu en classe et n'est pas populaire dans le domaine des sciences sociales, malgré une grande communauté d'utilisateur. Sa réplicabilité et transparence sont très faciles à tracer, étant donnée que c'est seulement une recherche de capture d'écran de sites web à une période donnée. L'outil est aussi encadré par le volontariat des utilisateurs; ce n'est pas une compagnie privée. Dans le cadre de ce projet, puisque les pages *Spotify* des artistes québécois ne sont pas très populaires, aucun utilisateur n'a effectué de captures d'écran aux dates voulues dans le cadre de cette étude. Pour des artistes plus populaires (artistes en nominations aux Grammys), cet outil serait d'autant plus utile.
 
 - **MyStreamCount** : Utile pour retracer les streams d'une chanson à une période donnée. L'outil est disponible gratuitement et offre même son API. Pour une utilisation avancée, il est aussi possible de payer un abonnement. Il n'est pas utilisé dans le domaine des sciences sociales et n'a pas une grande communauté d'utilisateur. Cependant, c'est un logiciel propriétaire issue d'une compagnie privée : la transparence et la réplicabilité est donc mitigée. Dans le cadre ce projet, puisque les pages *Spotify* des artistes québécois ne sont pas très populaires, aucun utilisateur n'a extrait les données aux dates voulues dans le cadre de cette étude. Pour des artistes plus populaires (artistes en nominations aux Grammys), cet outil serait d'autant plus utile.
 
-- **API de Chartmetrics** : mais je n'avais pas l'accès.
+- **API de Chartmetrics** : Écartée en raison du coût d'abonnement élevé pour un projet de session, malgré sa pertinence pour obtenir l'historique réel des streams québécois. Étant un logiciel propriétaire, cet outil n'a cependant pas la même niveau de transparence que les autres outils privilégiés dans le cadre d'une recherche scientifique.
 
-- **Word** : Corpus des textes des 10 chansons dans un seul fichier.
+- **Word** : J'ai copier-coller les textes des 10 chansons dans un seul fichier *Word*. Je l'ai utilisé par habitude et par nécessité d'efficacité pour une tâche simple. Cependant, il est clair qu'un différent type de fichier comme *Markdown* serait à privilégier, surtout en raison de son accessibilité et de sa transparence des données.
 
-- **Whisper** : Inefficace dans ce contexte
+- **Whisper** : Testé pour transcrire automatiquement l'audio des chansons en texte, mais écarté car le modèle ne segmente pas les vers ni les refrains de chansons et introduit des erreurs nuisant à l'analyse des rimes. Le fait de copier-coller les paroles à partir des sites web des artistes était plus efficace dans le contexte. Cependant, *Whisper* reste un outil hautement efficace et promouvant la science ouverte dans d'autres contextes.
 
-- **rvest** : Inefficace dans le contexte de retranscription de paroles. Problème éthique et technique dans le cadre de ce projet pour dépasser le paywall.
+- **rvest** : *rvest* est un "package" de référence en *R* pour l'extraction de données web (web scraping). Écarté pour l'extraction des paroles de chansons et la collecte des streams sur *Chartmetric* en raison d'obstacles techniques (mur payant, contenu dynamique en JavaScript) et éthiques (interdiction par les conditions d'utilisation). Pour l'extraction des paroles, le copier-coller manuel a été privilégié par simplicité pour un petit échantillon ($n = 10$). *rvest* trouverait son utilité dans un projet à plus grande échelle et à propos de chansons plus populaires. 
 
 # Analyse et visualisation des données
 
@@ -137,19 +122,17 @@ Présentez l'outil (R, Excel, Tableau, etc.) et comment vous vous en êtes servi
 
 ![Score de qualité textuelle des chansons en nomination à l'ADISQ 2024](images/graphique_paroles_adisq2024.png)
 
-**Figure 4** : Ce graphique a été complètement effectué par *Gemini* avec mes données et quelques prompts **À VOIR** (disponible sur *GitHub* dans `code`). Il a été créé pour le plaisir (fun dans le cadre du projet) plutôt que pour la qualité de mon travail. Je n'ai pas les compétences réelles pour réaliser ce graphique; c'est dans l'optique de me faire ouvrir les yeux quant aux possibilités de R ! On y croise $X_1$ et $X_2$ pour mesurer la probabilité de victoire d'une chanson en nomination. Dans ce cadre non-significatif et simulé, "Tite gomme" (classée #1 en popularité ($X_1$) et #5 pour la qualité de ses paroles ($X_2$)) aurait la plus grande chance de victoire à 22,6%, alors que "La fin du show" se situe à une probabilité de 13,4%.
+**Figure 4** : Ce graphique a été complètement effectué par *Gemini* avec mes données et quelques prompts (disponible sur *GitHub* dans `code`). Il a été créé pour le plaisir (fun dans le cadre du projet) plutôt que pour la qualité de mon travail. Je n'ai pas les compétences réelles pour réaliser ce graphique; c'est dans l'optique de me faire ouvrir les yeux quant aux possibilités de R ! On y croise $X_1$ et $X_2$ pour mesurer la probabilité de victoire d'une chanson en nomination. Dans ce cadre non-significatif et simulé, "Tite gomme" (classée #1 en popularité ($X_1$) et #5 pour la qualité de ses paroles ($X_2$)) aurait la plus grande chance de victoire à 22,6%, alors que "La fin du show" se situe à une probabilité de 13,4%.
 
 ![Probabilité prédite de victoire selon la popularité (X1) et les paroles (X2)](images/graphique_regression_logistique_adisq2024.png)
 
 ## Outils utilisés
 
-Présentez l'outil (R, Excel, Tableau, etc.) et comment vous vous en êtes servi.
+- **R**, **tidyverse**, **ggplot**, **dplyr**, **ggrepel**, **readr**: Pour l'analyse et la visualisation des données, le langage *R* (logiciel libre) et ses "packages" ont servi à effectuer les calculs statistiques et à produire les graphiques via l'écosystème *tidyverse*, qui regroupe *readr* pour l'importation des fichiers "CSV", *dplyr* pour la manipulation des tableaux (filtrage et création de variables) et *ggplot2* pour la construction des graphiques par couches, complétés par *ggrepel* afin d'éviter le chevauchement des étiquettes de texte sur le nuage de points.
 
-- **R**, **tidyverse**, **ggplot**, **dplyr**, **ggrepel**, **readr**: Graphiques
+- **Positron** : Environnement de développement utilisé pour exécuter les scripts *R*, générer les graphiques avec *ggplot2*, rédiger le rapport en *Markdown* et gérer les versions avec *Git/GitHub*. C'est un outil remarquable qui ne cesse de m'impressionner. Il s'agit d'un logiciel gratuit et à code source disponible (pas un logiciel libre approprement dit) dont la popularité est en pleine croissance en sciences sociales, s'imposant progressivement comme le successeur moderne de RStudio.
 
-- **Positron** : Pour utilisation language R et Markdown.
-
-- **Gemini** : Assistance aux graphiques
+- **Gemini 4 Neon** : Assistance à la construction du code *R* pour les graphiques et aide à la révision de texte durant l'entièreté du projet.
 
 # Discussion
 
@@ -181,9 +164,7 @@ Enfin, cette démarche quantitative n'offre aucun accès aux délibérations int
 
 D'abord, j'ai eu énormément de plaisir à utiliser les différents outils. Avant le début de ce cours, jamais je n'aurais pensé être en mesure de comprendre *GitHub* et *Positron*. Je vois totalement la pertinence dans le cadre d'une recherche scientifique (et même en dehors). J'ai vraiment l'impression de contrôler davantage mon environnement. À la fois l'IA rend cette compréhension possible, il reste que j'ai souvent des signaux d'alertes. Cependant, ce cours et ce projet m'ont permis de mettre mes mains sur ce-dernier. Tout au long de mon baccalauréat, j'ai évité l'IA et ses nombreux outils qui en découlent. Je suis heureux d'avoir testé mes réflexes dans un milieu formalisé comme ce cours.
 
-# Choix des outils
-
-Expliquez vos choix selon vos valeurs, votre philosophie ou vos besoins, en vous appuyant sur les critères vus en classe :
+Les outils dans le cadre de ce micro-projet ont été choisi selon les six critères vu dans ce cours. Tous les outils utilisés et non-utilisés (ceux que j'aurais voulu utiliser pour une étude plus complète) figurent dans le tableau ci-dessous. La plupart des outils utilisés sont intimements liés à la philosophie de la science ouverte (logiciels libres avec code sources ouverts ayant une excellente réplicabilité et transparence). L'IA a été hautement efficace comme assistant de recherche, surtout pour la collecte de données et la création de graphiques en *R*. Puisque les données sont publiques, il n'y avait pas de problèmes éthiques à les partager avec les différents modèles.
 
 ### Tableau des outils selon les critères du cours
 
@@ -202,7 +183,7 @@ Expliquez vos choix selon vos valeurs, votre philosophie ou vos besoins, en vous
 | **Chartmetrics (API)** | Coût élevé | Moyenne | Très faible | Bonne (via API) | Bonne | Bonne |
 | **Whisper** | Gratuit, code ouvert| Très grande | Croissante | Bonne | Élevée | Très bonne |
 | **rvest (R)** | Gratuit, code ouvert | Grande (communauté R) | Populaire | Excellente (écosystème R) | Très élevée | Élevée |
-| **R (et packages)** | Gratuit, code ouvert | Immense | Standard | Excellente | Maximale (code reproductible) | Très élevée |
+| **R (et packages)** | Gratuit, code disponible | Immense | Standard | Excellente | Maximale (code reproductible) | Très élevée |
 | **Positron** | Gratuit, code ouvert | En croissance | Émergente (remplace RStudio) | Excellente | Très élevée | Très élevée |
 
 # Références
