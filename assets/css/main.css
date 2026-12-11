@@ -1736,41 +1736,57 @@ input, select, textarea {
 				right: 1rem;
 				max-width: none;
 			}
-			}
+		}
 
-			.cv-apercu {
-				text-align: center;
-				margin: 2rem 0;
-			}
+		/* ---------- CV ---------- */
+		.cv-apercu {
+			text-align: center;
+			margin: 2rem 0;
+		}
 
-				.cv-apercu a.image {
-				display: block;
-				width: 100%;
-				max-width: 18rem;
-				margin: 0 auto 1.5rem auto;
-				border: 1px solid rgba(255, 255, 255, 0.35);
-			}
+		.cv-apercu a.image {
+			display: block;
+			position: relative;
+			width: 100%;
+			max-width: 18rem;
+			margin: 0 auto 1.5rem auto;
+			border: 1px solid rgba(255, 255, 255, 0.35);
+		}
 
-				.cv-apercu a.image img {
-				display: block;
-				width: 100%;
-				height: auto;
-			}
-			.projet {
-				text-align: center;
-				margin: 2rem 0;
-			}
+		/* ---------- Projets ---------- */
+		.projet {
+			text-align: center;
+			margin: 2rem 0;
+		}
 
-				.projet a.image {
-				display: block;
-				width: 100%;
-				max-width: 24rem;
-				margin: 0 auto 1.5rem auto;
-				border: 1px solid rgba(255, 255, 255, 0.35);
-			}
+		.projet a.image {
+			display: block;
+			position: relative;
+			width: 100%;
+			max-width: 24rem;
+			margin: 0 auto 1.5rem auto;
+			border: 1px solid rgba(255, 255, 255, 0.35);
+		}
 
-				.projet a.image img {
-				display: block;
-				width: 100%;
-				height: auto;
+		/* ---------- Effet commun (CV + projets) ---------- */
+		.cv-apercu a.image img,
+		.projet a.image img {
+			display: block;
+			width: 100%;
+			height: auto;
+			filter: brightness(0.8);                 /* sombre au repos */
+			transition: filter 0.3s ease;
+		}
+
+		.cv-apercu a.image:hover img,
+		.projet a.image:hover img {
+			filter: brightness(1.0) contrast(1.00);  /* plus clair au survol */
+		}
+
+		/* écrans tactiles : pas de survol, l'image reste assombrie */
+		@media (hover: none) {
+			.cv-apercu a.image img,
+			.projet a.image img {
+				filter: brightness(0.8);
 			}
+		}
